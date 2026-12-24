@@ -1,0 +1,172 @@
+# name | description | original file
+adventure
+adventure-01|A mountain bike among wild flowers above a valley|Advanture/1e17f88a-3d03-4794-b2ff-b4b384546210.JPG
+adventure-02|A mountain biker on a red dirt trail beneath prayer flags|Advanture/1eb0c250-a4cd-4808-891d-ad141bd0c39c.JPG
+adventure-03|Rocky slopes facing a wall of snow mountains|Advanture/20230531_150426.jpg
+adventure-04|A rider crossing an open valley floor|Advanture/20231028_154229.JPG
+adventure-05|A rider under a bright sun in a wide valley|Advanture/20231029_073836 2.JPG
+adventure-06|Cyclists passing a white chorten|Advanture/20231030_090532.JPG
+adventure-07|Riders stopping on a grassy hilltop|Advanture/40ad5e95-5f92-48d6-8f41-5f1cb89bc836.JPG
+adventure-08|Mountain bikers looking over terraced hills|Advanture/8758733c-e29f-4606-9512-ee2fb6cf00c6.JPG
+adventure-09|A downhill rider on a dirt trail|Advanture/976b945d-b27a-4e99-8eb8-93f7946e17c5.JPG
+adventure-10|Pack horses climbing to a snowy pass|Advanture/DSC-1019.JPG
+adventure-11|A rider entering a green forest trail|Advanture/DSC08635.JPG
+adventure-12|Two riders in deep forest|Advanture/DSC08646.JPG
+adventure-13|A forest trail with a Keep Green sign|Advanture/DSC08657.JPG
+adventure-14|Two travellers resting above a green valley|Advanture/IMG_20230913_201441_739.JPG
+adventure-15|Cyclists riding past the chortens at Dochu La|Advanture/IMG_20231109_224036_348.JPG
+adventure-16|A path winding through a broad golden valley|Advanture/IMG_20231109_224036_413.JPG
+adventure-17|Cyclists on an unpaved mountain road|Advanture/IMG_20231109_224036_479.JPG
+adventure-18|A bike leaning on a fence beside farm fields|Advanture/IMG_8781_jpg.JPG
+adventure-19|A mountain biker descending through forest|Advanture/b62ca121-fa89-476e-9f8b-1269690a4a2a.JPG
+adventure-20|Riders resting beneath prayer flags|Advanture/bcd50e95-2b50-4465-85d3-94b1098a9a47.JPG
+adventure-21|A mountain biker jumping on a forest trail|Advanture/d5f465bb-a0f6-4a77-aece-a65e2d8ea19e.JPG
+adventure-22|A rider on the bare ridges of a high valley|Advanture/fb01819f-a3be-40ad-887d-d59fb6dbe66b.JPG
+adventure-23|A cyclist on a high road above the clouds|Advanture/received_422222434848754 2.JPG
+adventure-24|Cyclists gathered beneath tall prayer flags|Landscape/2719a40a-9102-4566-aa9e-5cdb787f9e89.JPG
+adventure-25|A cyclist on a forest road|Landscape/9a5524a6-d053-4a36-881b-af063417f84e.JPG
+adventure-26|Two motorcyclists stopped on the road|Landscape/By Leewang Tobgay, President, The Badgers Motorcycle Club 25-2.PNG
+adventure-27|A cyclist climbing a mountain road|Landscape/IMG_7577.jpg
+adventure-28|A rider on a sandy forest road|Landscape/IMG_7594.jpg
+adventure-29|Bikes resting beside a mountain road|Landscape/IMG_7618.JPG
+adventure-30|Cyclists on a bend under dark clouds|Landscape/IMG_7655.jpg
+adventure-31|Cyclists climbing a winding road|Landscape/IMG_7660.jpg
+adventure-32|A cyclist crossing an iron bridge|Landscape/IMG_7718.jpg
+adventure-33|A cyclist on a road cut into the hillside|Landscape/IMG_7895.jpg
+adventure-34|A road lined with prayer flags and pines|Landscape/IMG_7955.jpg
+adventure-35|Cyclists beside a white chorten|Landscape/f9caaf66-927d-4a08-bfb5-586fa39d3dea.JPG
+adventure-36|A cyclist passing a calf on a quiet road|IMG_0032 (HEIC)
+adventure-37|Cyclists riding through a village with cattle|IMG_9914 (HEIC)
+culture
+culture-01|A farmer in a field of ripe rice|Culture/-DSC1382.JPG
+culture-02|A plane on the runway at Paro airport|Culture/-DSC1517.JPG
+culture-03|Paro Dzong above the farmland|Culture/-DSC1527.jpg
+culture-04|A dzong above the river|Culture/-DSC1552.JPG
+culture-05|A white temple below forested hills|Culture/-DSC1594.jpg
+culture-06|Two monks walking at Dochu La|Culture/-DSC1643.JPG
+culture-07|Punakha Dzong across the river|Culture/-DSC1717.jpg
+culture-08|A farmer winnowing grain|Culture/-DSC1814.JPG
+culture-09|Thimphu at night|Culture/20181122_221345-01.JPEG
+culture-10|An embroidered thangka behind an altar|Culture/20190219_091848.JPG
+culture-11|A dzong lit up at night|Culture/20190406_195051-01.jpg
+culture-12|The Buddha Dordenma statue on its hill at dusk|Culture/20190628_193836-01-01.JPEG
+culture-13|Red-roofed houses in the Paro valley|Culture/20190706_170026.JPG
+culture-14|The face of a golden Buddha statue|Culture/20190714_182735.JPG
+culture-15|Farmhouses among terraced fields|Culture/20190714_204606.JPG
+culture-16|A dzong beside its riverside road|Culture/20190804_220034.JPG
+culture-17|Frosted trees beside a temple wall|Culture/20190804_222238.JPG
+culture-18|Tiger's Nest seen through mist|Culture/20190905_121430.JPG
+culture-19|A farmhouse on a green hillside|Culture/770DBFE8-22B4-4370-8037-F5729197AC00.JPG
+culture-20|A small monastery on a bare ridge|Culture/974CD8E3-C2CF-4385-86A2-C2BB4F3DC00C-2940-000001A3CFB3E507.JPG
+culture-21|A stone village in a high valley|Culture/A9569DE1-1278-4EA0-B07E-E06EC06691BE.JPG
+culture-22|Chortens in snow|Culture/D796D529-437B-42DB-95DB-760C9CC0B322-29894-00001283B369EE7C.JPG
+culture-23|A white dzong among trees|Culture/DSC-1372.jpg
+culture-24|A crowd in bright festival dress|Culture/DSC-1415.JPG
+culture-25|A golden-roofed temple under a blue sky|Culture/DSC-3295.JPG
+culture-26|A monk beside a prayer wheel|Culture/DSC-3410.JPG
+culture-27|A farmer in a barley field|Culture/DSC-3412.JPG
+culture-28|A great Buddha statue above the trees|Culture/DSC_1032.JPG
+culture-29|A manor house among pines|Culture/DSC_3301.JPG
+culture-30|Young monks reading prayer texts|Culture/DSC_7392.JPG
+culture-31|A painted pavilion in the snow|Culture/FF837E0B-5CA5-4524-8C73-39A9E873927E-40415-00001D4D1689F17F.JPG
+culture-32|A tall temple tower with a stone path|Culture/IMG_0176.JPG
+culture-33|Women in woven dress below snow peaks|Culture/IMG_0878.jpg
+culture-34|Dark clouds over Bumthang farmland|Culture/IMG_20180709_214528_894.JPG
+culture-35|Plates of Bhutanese food|Culture/IMG_20180714_121229.JPG
+culture-36|Three stone chortens below cloudy peaks|Culture/IMG_20180813_125442_020.JPG
+culture-37|A river winding through green hills|Culture/IMG_20180905_200656_431.JPG
+culture-38|Prayer flags on a snowy ridge|Culture/IMG_20190225_220512_638.JPG
+culture-39|A dzong and village under pink clouds|Culture/IMG_20230913_201441_588 2.JPG
+culture-40|Punakha Dzong behind flowering trees|Culture/IMG_4528.JPG
+culture-41|A dzong on a green hillside|Culture/IMG_4548.JPG
+culture-42|The vegetable market|Culture/IMG_6674.JPG
+culture-43|A walker among tall pines|Culture/Marcus%20Westberg%20Bumthang%2020235.jpg
+culture-44|A circle dance in a dzong courtyard|Culture/P1011404.JPG
+culture-45|Women of Laya in festival dress|Culture/P1011455.JPG
+culture-46|Young monks sitting on the grass|Culture/P1011723.JPG
+culture-47|A woman wearing a silver amulet and coral beads|Culture/P1012184 2.JPG
+culture-48|Tashichho Dzong in the Thimphu valley|Culture/PSX_20190316_204854-02-01.JPEG
+culture-49|A couple on a ridge above a wide valley|Culture/PSX_20190321_181535-01.JPEG
+culture-50|An old temple on a dry hillside|Culture/WhatsApp Image 2025-06-23 at 12.36.13.jpeg
+culture-51|A painted wooden corridor|Culture/_DSC9052-01.JPEG
+culture-52|A highland village behind pink flowers|Culture/received_2168390456764135.JPEG
+culture-53|A chorten seen through a dark window|Culture/received_2178975439048927.JPEG
+culture-54|Punakha valley from a yellow temple wall|Landscape/DSC08422.JPG
+culture-55|Inside the courtyard of a dzong|Landscape/DSC09475.JPG
+culture-56|A hillside village below the mountains|Landscape/DSC09678.JPG
+culture-57|Women preparing green chillies|Landscape/Haa by Marcus Westberg10.jpg
+culture-58|Punakha Dzong with jacaranda in flower|Landscape/IMG_1718.jpg
+culture-59|White chortens among autumn hills|Landscape/IMG_2105.JPG
+culture-60|A temple tower on a hill in Punakha|Landscape/IMG_6397.jpg
+culture-61|A dzong window above a sea of cloud|Landscape/IMG_7590_jpg.JPG
+culture-62|A traditional farmhouse with drying crops|Landscape/IMG_8250.JPEG
+culture-63|A lodge among trees|Landscape/Overview-1.jpg
+culture-64|Bowls of Bhutanese curries and fresh vegetables|Landscape/Sakteng 070723 by Amp Sripimanwat-25.jpg
+culture-65|Cherry blossom beside a temple|Landscape/birum-dogiz-4032x3024.jpg
+culture-66|A wooden farmhouse dining room|Landscape/figap-lulat.jpg
+culture-67|Punakha Dzong's tower above purple jacaranda|Landscape/punakhadzong1.jpg
+culture-68|A dzong and covered bridge reflected at night|IMG_0831 (HEIC)
+culture-69|The Buddha Dordenma statue on its golden base|IMG_0961 (HEIC)
+culture-70|Carved and painted windows of a dzong|IMG_1018 (HEIC)
+culture-71|Chendebji Chorten|IMG_8437 (HEIC)
+culture-72|A stone farmhouse below snowy cliffs|IMG_8962 (HEIC)
+festival
+festival-01|Dancers in white skirts at a festival|Culture/DSC-9588.jpg
+festival-02|A masked dance in front of a dzong|Culture/IMG_0894.jpg
+festival-03|A masked dancer against a blue sky|Culture/P1012020.JPG
+festival-04|Black yak-hair tents below the peaks|Festivel/DSC01259.jpg
+festival-05|Highland herders with their dogs|Festivel/DSC01367.jpg
+festival-06|A line of highlanders below a snowy ridge|Festivel/DSC01373.jpg
+festival-07|A procession on the steps of a dzong|Festivel/DSC09413.jpg
+festival-08|Masked dancers in a crowded courtyard|Festivel/DSC09438.jpg
+festival-09|A decorated yak with its herders|Festivel/LLL05041.jpg
+festival-10|Highland dancers in woven dress|Festivel/LLL05108.jpg
+festival-11|A long line of dancers in a mountain field|Festivel/LLL05256.jpg
+festival-12|Tall flags in front of jagged peaks|Festivel/LLL05275.jpg
+festival-13|A Laya woman at the highland festival|Festivel/LLL05305.jpg
+festival-14|Yaks below a wall of mountains|Festivel/LLL05981.jpg
+festival-15|An archer at a highland festival|Festivel/LLL06067.jpg
+festival-16|Two performers in bright costume|Festivel/LLL07600.jpg
+festival-17|Highland dancers in a circle|Festivel/LLL08043.jpg
+festival-18|A dancer in a red wrathful mask|Landscape/DSC00232_1 (1).jpg
+festival-19|A clown in a red mask|Landscape/DSC09257~3.jpg
+festival-20|Musicians seated beneath tall flags|Landscape/DSC09260.JPG
+festival-21|The Royal Highland Festival ground in Laya|Landscape/DSC09267.JPG
+festival-22|Festival visitors below steep mountains|Landscape/DSC09269.JPG
+festival-23|A deer-masked dancer in mid leap|Landscape/DSC09574.JPG
+festival-24|Dancers in gold brocade hats|Landscape/IMG_1240.jpg
+festival-25|A line of women singing at a festival|Landscape/IMG_1658.jpg
+festival-26|A great thongdrol unrolled at a festival|IMG_8460 (HEIC)
+festival-27|A thongdrol hanging from a dzong wall|IMG_8661 (HEIC)
+wildlife
+wildlife-01|A butterfly on an orange flower|Flora and fuuna/DSC-3360.JPG
+wildlife-02|Yaks grazing on a high pasture|Landscape/DSC01799.JPG
+wildlife-03|A yak beside a stone hut|Landscape/DSC08716.JPG
+wildlife-04|Black-necked cranes in the Phobjikha valley|Landscape/UNADJUSTEDNONRAW-thumb-3a3.JPG
+landscape
+landscape-01|A peak glowing at sunrise|Advanture/DSC-0995.jpg
+landscape-02|A walker below a white mountain|Culture/IMG_1442.jpg
+landscape-03|A bare peak under a wide sky|Culture/IMG_3746.JPG
+landscape-04|A line of snow peaks above the forest|Landscape/20190804_215126.JPG
+landscape-05|A village below cloudy snow mountains|Landscape/20230720_181337.JPG
+landscape-06|A grassy plain below bare mountains|Landscape/2BB8B861-6B66-40CF-A2D7-F8F4F3796E81-11972-000007FC8C28FFFB.JPG
+landscape-07|A stream through a green mountain valley|Landscape/A8FECFBA-ED40-4E47-B3D0-9DCC29288CD4-1224-000000B3CDC98B55.JPG
+landscape-08|A mountain lake at first light|Landscape/DSC-0979.JPG
+landscape-09|A long lake between steep slopes|Landscape/DSC00036.JPG
+landscape-10|Scattered farms on a green hillside|Landscape/DSC01774.JPG
+landscape-11|A walker facing a distant line of snow peaks|Landscape/DSC01882.JPG
+landscape-12|A trekking camp on a stony plain|Landscape/DSC01915.JPG
+landscape-13|A river below a glaciated mountain|Landscape/DSC08857.JPG
+landscape-14|A trail over snowy rocks|Landscape/DSC09302.JPG
+landscape-15|A glacier lake below snow peaks|Landscape/DSC09335.JPG
+landscape-16|Snow mountains at the head of a valley|Landscape/DSC09368.jpg
+landscape-17|Evening light on a golden hillside|Landscape/DSC09669.JPG
+landscape-18|A snow peak at the end of a gorge|Landscape/F2A6A990-7524-4A6E-9138-BBF8FE10A8AE-5249-000004C26A427DBD.JPG
+landscape-19|A wide view of brown valleys and snow ridges|Landscape/IMG_4345.jpg
+landscape-20|A glaciated peak above autumn scrub|Landscape/IMG_4366.jpg
+landscape-21|Tents lit up below a snow mountain at night|Landscape/IMG_4494.jpg
+landscape-22|A line of Himalayan summits|Landscape/PSX-20190329-204630-01.JPEG
+landscape-23|River bends and low cloud in the Punakha valley|Landscape/wangdi-dzong-1024x492.jpg
+landscape-24|A sheer wall of snow and ice|IMG_0976 (HEIC)
+landscape-25|Ripe rice terraces|IMG_4529 (HEIC)
+landscape-26|Farmland below snowy cliffs|IMG_8950 (HEIC)
