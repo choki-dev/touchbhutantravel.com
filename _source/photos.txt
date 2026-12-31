@@ -1,0 +1,516 @@
+# photo | kind, for the gallery page buttons | description | pages that show it | original file
+gallery-001|culture|Two monks walking at Dochu La|gallery|Gallary/-DSC1643.JPG
+gallery-002|culture|Prayer flags with a hilltop monastery village beyond|gallery trans-bhutan-trail jomolhari-trek|Gallary/11407001167ugyenNo.5.JPG
+gallery-003|adventure|A walker in a yellow jacket facing a line of snow peaks|gallery short-hikes-in-bhutan trans-bhutan-trail jomolhari-trek|Gallary/20190413-155856.JPG
+gallery-004|culture|The face of a golden Buddha statue|gallery 7-day-cultural-tour|Gallary/20190714_182735.JPG
+gallery-005|culture|Farmhouses among terraced fields|gallery 13-day-cultural-tour|Gallary/20190714_204606.JPG
+gallery-006|landscape|Farmhouses and low cloud in a green valley|gallery 10-day-cultural-tour|Gallary/20190728_193246.JPG
+gallery-007|landscape|A line of snow peaks above the forest|gallery short-hikes-in-bhutan jomolhari-trek|Gallary/20190804_215126.JPG
+gallery-008|culture|A white chorten beside a river and village|gallery short-hikes-in-bhutan fly-fishing-tour|Gallary/20190804_220034.JPG
+gallery-009|adventure|Cyclists stopping to look at the snow peaks|gallery great-bhutan-bicycle-journey|Gallary/20231025_125138 2.JPG
+gallery-010|adventure|A rider under a bright sun in a wide valley|gallery great-bhutan-bicycle-journey|Gallary/20231029_073836 2.JPG
+gallery-011|adventure|Cyclists gathered beneath tall prayer flags|gallery|Gallary/2719a40a-9102-4566-aa9e-5cdb787f9e89.JPG
+gallery-012|wildlife|Close view of a kalij pheasant|gallery bird-watching-tour|Gallary/279797532_2523875147747657_2852126535712072173_n.jpg
+gallery-013|adventure|A pack train crossing deep snow|gallery snowman-trek|Gallary/5DCAB2FF-34DA-4FC0-8591-5B7DA6FF1738-1224-000000B8C3616FE3.JPG
+gallery-014|wildlife|A vulture landing on river stones|gallery bird-watching-tour|Gallary/99123349_1892521650883013_5632815644102623232_n 2.jpg
+gallery-015|landscape|A stream through a green mountain valley|gallery|Gallary/A8FECFBA-ED40-4E47-B3D0-9DCC29288CD4-1224-000000B3CDC98B55.JPG
+gallery-016|landscape|A river running from a snow peak|gallery|Gallary/D90D9E23-3149-41A6-A34E-42775284771C-5249-000004C194623243.JPG
+gallery-017|landscape|Prayer flags strung before a snow peak|gallery jomolhari-trek|Gallary/DSC-0971.JPG
+gallery-018|landscape|A mountain lake at first light|gallery jomolhari-trek|Gallary/DSC-0979.JPG
+gallery-019|landscape|A peak glowing at sunrise|gallery jomolhari-trek snow-leopard-trek|Gallary/DSC-0995.jpg
+gallery-020|adventure|Pack horses climbing to a snowy pass|gallery jomolhari-trek snowman-trek|Gallary/DSC-1019.JPG
+gallery-021|landscape|Green hillsides under low cloud|gallery short-hikes-in-bhutan trans-bhutan-trail|Gallary/DSC-3274.JPG
+gallery-022|culture|A golden temple in a flower garden|gallery 13-day-cultural-tour|Gallary/DSC-3330.JPG
+gallery-023|wildlife|A butterfly on an orange flower|gallery bird-watching-tour|Gallary/DSC-3365.JPG
+gallery-024|culture|A schoolboy walking home past tall prayer flags|gallery trans-bhutan-trail|Gallary/DSC-3435.JPG
+gallery-025|wildlife|Black-necked cranes on frosted grass|gallery trans-bhutan-trail bird-watching-tour|Gallary/DSC-3742.JPG
+gallery-026|festival|A festival clown in a white mask|gallery|Gallary/DSC00135.JPG
+gallery-027|festival|A masked dancer turning on the grass|gallery|Gallary/DSC00147.JPG
+gallery-028|festival|Masked dancers leaping in yellow silk|gallery|Gallary/DSC00168 2.JPG
+gallery-029|festival|A red-masked clown among the dancers|gallery 10-day-cultural-tour|Gallary/DSC00172.JPG
+gallery-030|festival|Highland herders with their dogs|gallery|Gallary/DSC01367.jpg
+gallery-031|wildlife|A yak grazing on a wooded hillside|gallery dagala-thousand-lakes-trek|Gallary/DSC01787.JPG
+gallery-032|landscape|High moorland under a deep blue sky|gallery dagala-thousand-lakes-trek|Gallary/DSC01856 2.JPG
+gallery-033|landscape|A walker facing a distant line of snow peaks|gallery dagala-thousand-lakes-trek|Gallary/DSC01882.JPG
+gallery-034|adventure|Trekkers resting in front of distant snow peaks|gallery dagala-thousand-lakes-trek|Gallary/DSC01889.JPG
+gallery-035|adventure|A green tent at sunrise in the mountains|gallery dagala-thousand-lakes-trek|Gallary/DSC01900 2.JPG
+gallery-036|landscape|A trekking camp on a stony plain|gallery dagala-thousand-lakes-trek|Gallary/DSC01915.JPG
+gallery-037|adventure|A touring motorcycle parked on a mountain bend|gallery motorcycle-grand-tour|Gallary/DSC01937.JPG
+gallery-038|landscape|Paro Dzong below snow-dusted mountains|gallery|Gallary/DSC07505.jpg
+gallery-039|landscape|Paro Dzong and the valley from above|gallery 7-day-cultural-tour|Gallary/DSC08437.JPG
+gallery-040|culture|A dog asleep on the wall opposite Tiger's Nest|gallery 7-day-cultural-tour 10-day-cultural-tour hidden-trails-of-himalayas bird-watching-tour|Gallary/DSC08478.JPG
+gallery-041|culture|A tall white chorten on a green hill|gallery short-hikes-in-bhutan|Gallary/DSC08507.JPG
+gallery-042|landscape|Two hikers on a grassy outcrop above a wide valley|gallery short-hikes-in-bhutan snowman-trek|Gallary/DSC08518.JPG
+gallery-043|festival|A dancer in red silk before a festival crowd|gallery short-hikes-in-bhutan|Gallary/DSC08550.JPG
+gallery-044|culture|A family in Bhutanese dress by a stream|gallery short-hikes-in-bhutan|Gallary/DSC08557 2.JPG
+gallery-045|festival|A white-masked dancer in bright silk|gallery|Gallary/DSC08562.JPG
+gallery-046|festival|Masked dancers in brocade at a dzong|gallery|Gallary/DSC08566.JPG
+gallery-047|festival|Dancers in golden masks lined up at a festival|gallery|Gallary/DSC08574.JPG
+gallery-048|festival|A volunteer helping an elder through the festival crowd|gallery|Gallary/DSC08575.JPG
+gallery-049|festival|A masked dancer standing in a dzong courtyard|gallery|Gallary/DSC08578.JPG
+gallery-050|festival|Women singing in a row at a festival|gallery|Gallary/DSC08585.JPG
+gallery-051|culture|Two travellers in Bhutanese dress outside a dzong|gallery|Gallary/DSC08589.JPG
+gallery-052|culture|Three children in bright national dress|gallery|Gallary/DSC08593.JPG
+gallery-053|adventure|Two mountain bikers riding a trail under prayer flags|gallery hidden-trails-of-himalayas|Gallary/DSC08643.JPG
+gallery-054|adventure|Two riders in deep forest|gallery hidden-trails-of-himalayas|Gallary/DSC08646.JPG
+gallery-055|landscape|A deep blue lake below two snow peaks|gallery snowman-trek|Gallary/DSC08702.JPG
+gallery-056|adventure|Two trekkers above twin mountain lakes|gallery snowman-trek|Gallary/DSC08708.JPG
+gallery-057|adventure|Pack animals crossing a snowy slope below a sharp white peak|gallery jomolhari-trek snow-leopard-trek|Gallary/DSC08748.JPG
+gallery-058|adventure|A trekker looking over a deep mountain valley|gallery snowman-trek|Gallary/DSC08774.JPG
+gallery-059|adventure|Two trekkers looking out at snowy ridges|gallery snowman-trek|Gallary/DSC08776.JPG
+gallery-060|landscape|A pack caravan passing a wall of snow mountains|gallery snowman-trek|Gallary/DSC08849.jpg
+gallery-061|wildlife|Blue sheep grazing among rocks|gallery nub-tshonapata-trek snowman-trek|Gallary/DSC08853 3.JPG
+gallery-062|landscape|Green ridges under passing clouds|gallery nub-tshonapata-trek|Gallary/DSC09222.JPG
+gallery-063|landscape|Rain falling over blue hills|gallery nub-tshonapata-trek|Gallary/DSC09224.JPG
+gallery-064|adventure|A red and white tent on a misty green ridge|gallery nub-tshonapata-trek|Gallary/DSC09231.JPG
+gallery-065|wildlife|A yak in a meadow above layered hills|gallery nub-tshonapata-trek|Gallary/DSC09244 2.JPG
+gallery-066|festival|A clown in a red mask|gallery|Gallary/DSC09257~3.jpg
+gallery-067|festival|Musicians seated beneath tall flags|gallery|Gallary/DSC09260.JPG
+gallery-068|festival|Tall flags and a festival crowd below jagged peaks|gallery|Gallary/DSC09261.JPG
+gallery-069|festival|Men in highland dress at a festival|gallery trans-bhutan-trail|Gallary/DSC09266.JPG
+gallery-070|festival|The Royal Highland Festival ground in Laya|gallery|Gallary/DSC09267.JPG
+gallery-071|festival|Festival visitors below steep mountains|gallery snow-leopard-trek|Gallary/DSC09269.JPG
+gallery-072|landscape|An icy river in a brown mountain valley|gallery snowman-trek|Gallary/DSC09294.JPG
+gallery-073|adventure|A trekker on a path through golden larches|gallery snowman-trek|Gallary/DSC09395.JPG
+gallery-074|festival|A procession on the steps of a dzong|gallery 7-day-cultural-tour|Gallary/DSC09413.jpg
+gallery-075|festival|Masked dancers in a crowded courtyard|gallery 7-day-cultural-tour|Gallary/DSC09438.jpg
+gallery-076|culture|Inside the courtyard of a dzong|gallery 10-day-cultural-tour|Gallary/DSC09475.JPG
+gallery-077|festival|A masked dancer with festival banners|gallery 10-day-cultural-tour|Gallary/DSC09566.JPG
+gallery-078|festival|A deer-masked dancer in mid leap|gallery|Gallary/DSC09574.JPG
+gallery-079|festival|Dancers whirling in a dzong courtyard|gallery 7-day-cultural-tour|Gallary/DSC09576.jpg
+gallery-080|landscape|The broad open floor of the Phobjikha valley|gallery|Gallary/DSC09663.JPG
+gallery-081|landscape|Green fields and morning light in the Phobjikha valley|gallery druk-path-trek|Gallary/DSC09766 2.JPG
+gallery-082|culture|Travellers laughing together in the forest|gallery|Gallary/DSC09953 2.jpg
+gallery-083|adventure|A group on the trail to Tiger's Nest|gallery snow-leopard-trek|Gallary/DSC09953.JPG
+gallery-084|landscape|Tiger's Nest on its cliff above the forest|gallery motorcycle-grand-tour|Gallary/DSC09965.JPG
+gallery-085|adventure|A trekker in front of a snow-streaked mountain|gallery snow-leopard-trek|Gallary/DSC09976 2.JPG
+gallery-086|culture|A traveller beside the red and white chortens of Dochu La|gallery|Gallary/DSC09983.jpg
+gallery-087|adventure|A trekker below ruins and a snow peak|gallery snow-leopard-trek|Gallary/DSC09993.JPG
+gallery-088|culture|Bowls of Bhutanese dishes on a woven cloth|gallery|Gallary/DSC_1595.JPG
+gallery-089|culture|A manor house among pines|gallery|Gallary/DSC_3301.JPG
+gallery-090|culture|A monk beside a prayer wheel|gallery 13-day-cultural-tour|Gallary/DSC_3410.JPG
+gallery-091|culture|A schoolboy in a checked gho with a backpack|gallery 10-day-cultural-tour|Gallary/DSC_3432.JPG
+gallery-092|culture|Monks at prayer in a painted temple hall|gallery 13-day-cultural-tour|Gallary/DSC_7337.JPG
+gallery-093|culture|Young monks reading prayer texts|gallery|Gallary/DSC_7392.JPG
+gallery-094|adventure|A hiker resting on a rock above blue ridges|gallery trans-bhutan-trail snowman-trek|Gallary/IMG-8655.JPG
+gallery-095|landscape|A walker above a mountain lake on a cloudy day|gallery|Gallary/IMG_0375.HEIC
+gallery-096|culture|A fresh-baked pie held up against the mountains|gallery dagala-thousand-lakes-trek|Gallary/IMG_0423.JPG
+gallery-097|adventure|A motorcycle group beside tall white prayer flags|gallery motorcycle-grand-tour|Gallary/IMG_0632.jpg
+gallery-098|landscape|Snow peaks beyond a forested ridge|gallery bhutan-freedom-cycling motorcycle-grand-tour|Gallary/IMG_0934.jpg
+gallery-099|adventure|A cyclist on a quiet valley road|gallery great-bhutan-bicycle-journey|Gallary/IMG_0967.jpg
+gallery-100|culture|Three travellers above the rice fields of Punakha|gallery bhutan-freedom-cycling trans-bhutan-trail|Gallary/IMG_1097.jpg
+gallery-101|landscape|A river winding between golden rice terraces|gallery 7-day-cultural-tour|Gallary/IMG_1102.jpg
+gallery-102|adventure|A cyclist on a shaded mountain bend|gallery trans-bhutan-trail|Gallary/IMG_1172.jpg
+gallery-103|adventure|Two cyclists on an open mountain road|gallery bhutan-freedom-cycling|Gallary/IMG_1299.jpg
+gallery-104|adventure|Mountain bikers in line on a forest trail|gallery hidden-trails-of-himalayas|Gallary/IMG_1478.jpg
+gallery-105|culture|A traveller giving a thumbs up by prayer flags|gallery hidden-trails-of-himalayas|Gallary/IMG_1488.jpg
+gallery-106|landscape|Cattle grazing in the Phobjikha valley|gallery hidden-trails-of-himalayas great-bhutan-bicycle-journey|Gallary/IMG_1560.jpg
+gallery-107|culture|A traveller sitting at a painted temple door|gallery hidden-trails-of-himalayas|Gallary/IMG_1599.jpg
+gallery-108|culture|Two travellers on a wall inside a dzong|gallery hidden-trails-of-himalayas|Gallary/IMG_1611.jpg
+gallery-109|adventure|Rafting on a clear river|gallery short-hikes-in-bhutan motorcycle-grand-tour fly-fishing-tour|Gallary/IMG_2040.JPG
+gallery-110|culture|A student group on a ridge with distant peaks|gallery 7-day-cultural-tour|Gallary/IMG_2142.jpg
+gallery-111|landscape|The chortens of Dochu La under snow|gallery 7-day-cultural-tour jomolhari-trek|Gallary/IMG_2550.JPG
+gallery-112|festival|Crowds filling the courtyard at the Thimphu festival|gallery 13-day-cultural-tour|Gallary/IMG_3663.JPG
+gallery-113|adventure|Cyclists in front of Punakha Dzong|gallery hidden-trails-of-himalayas|Gallary/IMG_3816.JPG
+gallery-114|landscape|A glaciated peak above autumn scrub|gallery|Gallary/IMG_4366.jpg
+gallery-115|landscape|A mountain lake lit gold at sunset|gallery dagala-thousand-lakes-trek|Gallary/IMG_5647.JPG
+gallery-116|adventure|A tent beside a snowy lake|gallery snowman-trek|Gallary/IMG_6524.HEIC
+gallery-117|landscape|Tiger's Nest and the Paro valley under a blue sky|gallery 7-day-cultural-tour|Gallary/IMG_7057_jpg.JPG
+gallery-118|adventure|A cyclist taking a break on a mountain road|gallery great-bhutan-bicycle-journey|Gallary/IMG_7665.jpg
+gallery-119|adventure|A smiling trekking guide in front of snow peaks|gallery snow-leopard-trek|Gallary/IMG_9134.JPG
+gallery-120|adventure|A trekker with a full pack on a green hill|gallery nub-tshonapata-trek|Gallary/IMG_9825.JPG
+gallery-121|festival|Drummers and tall flags in front of a jagged peak|gallery|Gallary/LLL05083.jpg
+gallery-122|festival|Highland dancers in woven dress|gallery|Gallary/LLL05108.jpg
+gallery-123|festival|Highland dancers in a circle|gallery|Gallary/LLL05155.jpg
+gallery-124|festival|A herder leading a decorated yak|gallery|Gallary/LLL05202.jpg
+gallery-125|festival|A highland festival below the mountains|gallery|Gallary/LLL05271.jpg
+gallery-126|festival|An archer at a highland festival|gallery|Gallary/LLL06067.jpg
+gallery-127|festival|Two women in the pointed bamboo hats of Laya|gallery|Gallary/LLL06153.jpg
+gallery-128|festival|A resting yak wearing a red wool headdress|gallery|Gallary/LLL07249.jpg
+gallery-129|festival|Two performers in bright costume|gallery|Gallary/LLL07600.jpg
+gallery-130|culture|Red and green chillies drying on a roof|gallery 10-day-cultural-tour druk-path-trek|Gallary/Marcus%20Westberg%20Bumthang%20202311.jpg
+gallery-131|culture|Young monks sitting on the grass|gallery 13-day-cultural-tour druk-path-trek|Gallary/P1011723.JPG
+gallery-132|culture|A woman wearing a silver amulet and coral beads|gallery|Gallary/P1012184 2.JPG
+gallery-133|culture|Two highland women walking past a prayer flag|gallery short-hikes-in-bhutan|Gallary/P1012436.JPG
+gallery-134|festival|A festival visitor eating lunch in a dzong courtyard|gallery|Gallary/P1012746.JPG
+gallery-135|culture|Tashichho Dzong in the Thimphu valley|gallery 13-day-cultural-tour|Gallary/PSX_20190316_204854-02-01.JPEG
+gallery-136|culture|A couple on a ridge above a wide valley|gallery 10-day-cultural-tour|Gallary/PSX_20190321_181535-01.JPEG
+gallery-137|adventure|A fisherman in the river holding a golden mahseer|gallery bird-watching-tour fly-fishing-tour|Gallary/Picture1.png
+gallery-138|wildlife|Black-necked cranes in the Phobjikha valley|gallery trans-bhutan-trail|Gallary/UNADJUSTEDNONRAW-thumb-3a3.JPG
+gallery-139|wildlife|A white wagtail on barbed wire|gallery bird-watching-tour|Gallary/Wangdue by Marcus Westberg53.jpg
+gallery-140|festival|Women dancing in bright woven kiras|gallery|Gallary/_DSC1313 (1).JPEG
+gallery-141|culture|A plane on the runway at Paro airport|gallery snow-leopard-trek|Gallary/_DSC1517.JPG
+gallery-142|culture|A family in Bhutanese dress in a pine forest|gallery 7-day-cultural-tour|Gallary/b737d8ff-5ad3-43ee-b777-da459774520f 2.JPG
+gallery-143|festival|Masked dancers leaping in bright silk|gallery|Gallary/mask dance.JPG
+gallery-144|culture|Punakha Dzong's tower above purple jacaranda|gallery 10-day-cultural-tour trans-bhutan-trail|Gallary/punakhadzong1.jpg
+gallery-145|wildlife|A black-necked crane stretching its wing|gallery bird-watching-tour|Gallary/spot the endangered black necked crane.jpg
+7-day-cultural-tour-001||A cyclist passing grazing yaks on a hillside|7-day-cultural-tour|culture/7 days pic/0cb9390b-a90f-43db-b030-fd78814ea07d.JPG
+7-day-cultural-tour-002||Paro Dzong below dark mountains and snow|7-day-cultural-tour|culture/7 days pic/20190804_222153.JPG
+7-day-cultural-tour-003||Crowds below the tower of Tashichho Dzong during a festival|7-day-cultural-tour|culture/7 days pic/DSC08535.JPG
+7-day-cultural-tour-004||A great Buddha statue above the trees|7-day-cultural-tour|culture/7 days pic/DSC_1032.JPG
+7-day-cultural-tour-005||A traveller holding up an autumn leaf outside Tashichho Dzong|7-day-cultural-tour|culture/7 days pic/IMG-20181102-WA0009.JPG
+7-day-cultural-tour-006||Travellers at a riverside picnic with their guide|7-day-cultural-tour short-hikes-in-bhutan|culture/7 days pic/IMG-20191016-WA0007.JPG
+7-day-cultural-tour-007||A sheet of personal postage stamps beside a picture of Tiger's Nest|7-day-cultural-tour 10-day-cultural-tour|culture/7 days pic/IMG-20191022-WA0000.JPG
+7-day-cultural-tour-008||A family above the valley with Tashichho Dzong behind|7-day-cultural-tour|culture/7 days pic/IMG-20191022-WA0004.JPG
+7-day-cultural-tour-009||Two travellers looking over the river to Punakha Dzong at dusk|7-day-cultural-tour|culture/7 days pic/IMG-20191022-WA0007.JPG
+7-day-cultural-tour-010||Two travellers facing Khamsum Yuelley Namgyel temple|7-day-cultural-tour|culture/7 days pic/IMG_0185.jpg
+7-day-cultural-tour-011||A stone path beside the white walls of a dzong|7-day-cultural-tour|culture/7 days pic/IMG_0651.jpg
+7-day-cultural-tour-012||A tour group outside Tashichho Dzong|7-day-cultural-tour|culture/7 days pic/IMG_1029.HEIC
+7-day-cultural-tour-013||A family in the garden of a dzong in autumn|7-day-cultural-tour|culture/7 days pic/IMG_1682.jpg
+7-day-cultural-tour-014||A hiker beside a stone cairn on a bare ridge|7-day-cultural-tour|culture/7 days pic/IMG_1783.jpg
+7-day-cultural-tour-015||Two men in ghos with Tiger's Nest behind|7-day-cultural-tour|culture/7 days pic/IMG_1798.JPG
+7-day-cultural-tour-016||Four travellers tasting drinks indoors|7-day-cultural-tour|culture/7 days pic/IMG_1874.jpg
+7-day-cultural-tour-017||Two travellers on a balcony above a river valley|7-day-cultural-tour|culture/7 days pic/IMG_1911.jpg
+7-day-cultural-tour-018||Two travellers and a monk on a path to a chorten|7-day-cultural-tour|culture/7 days pic/IMG_2065.jpg
+7-day-cultural-tour-019||Two travellers below the white walls of Paro Dzong|7-day-cultural-tour|culture/7 days pic/IMG_2363.JPG
+7-day-cultural-tour-020||Two travellers in dry grass below a dzong|7-day-cultural-tour|culture/7 days pic/IMG_2373.jpg
+7-day-cultural-tour-021||Punakha Dzong behind flowering trees|7-day-cultural-tour|culture/7 days pic/IMG_4528.JPG
+7-day-cultural-tour-022||A vegetable garden in a wide valley|7-day-cultural-tour|culture/7 days pic/IMG_5218.JPG
+7-day-cultural-tour-023||The vegetable market|7-day-cultural-tour|culture/7 days pic/IMG_6674.JPG
+7-day-cultural-tour-024||A line of Himalayan summits|7-day-cultural-tour jomolhari-trek|culture/7 days pic/PSX-20190329-204630-01.JPEG
+7-day-cultural-tour-025||Punakha Dzong and yellow rice fields from above|7-day-cultural-tour|culture/7 days pic/Picture1.png
+10-day-cultural-tour-001||Two travellers and two guides in ghos in a pine forest|10-day-cultural-tour|culture/10 Days pic/20190330_090330.JPG
+10-day-cultural-tour-002||A group by the stone wall below Paro Dzong|10-day-cultural-tour druk-path-trek|culture/10 Days pic/20190423_164333.JPG
+10-day-cultural-tour-003||Low cloud over the Punakha valley and its dzong|10-day-cultural-tour snow-leopard-trek|culture/10 Days pic/20231002_073136.JPG
+10-day-cultural-tour-004||A group in Bhutanese dress on a suspension bridge|10-day-cultural-tour|culture/10 Days pic/20231016_101914.JPG
+10-day-cultural-tour-005||Bottles and glasses of Red Panda beer on a table|10-day-cultural-tour|culture/10 Days pic/2D298A68-B0AB-41A9-A6FA-3D3D0A5E4B12.jpg
+10-day-cultural-tour-006||A masked festival clown wrapped in a shawl|10-day-cultural-tour trans-bhutan-trail|culture/10 Days pic/DSC00100.jpg
+10-day-cultural-tour-007||A dancer in a red wrathful mask|10-day-cultural-tour|culture/10 Days pic/DSC00232_1 (1).jpg
+10-day-cultural-tour-008||A dancer in a deer mask performing before a crowd|10-day-cultural-tour 13-day-cultural-tour|culture/10 Days pic/DSC09580.JPG
+10-day-cultural-tour-009||A hillside village below the mountains|10-day-cultural-tour|culture/10 Days pic/DSC09678.JPG
+10-day-cultural-tour-010||Two travellers and their guide with Tiger's Nest behind|10-day-cultural-tour druk-path-trek|culture/10 Days pic/FB_IMG_1547555812050.JPG
+10-day-cultural-tour-011||A group together after dinner in a wood-panelled room|10-day-cultural-tour|culture/10 Days pic/IMG-20231031-WA0005.JPG
+10-day-cultural-tour-012||Two hikers on a rocky point above a wide valley|10-day-cultural-tour|culture/10 Days pic/IMG_1447.HEIC
+10-day-cultural-tour-013||Punakha Dzong with jacaranda in flower|10-day-cultural-tour|culture/10 Days pic/IMG_1718.jpg
+10-day-cultural-tour-014||A pink buckwheat field below green hills|10-day-cultural-tour|culture/10 Days pic/IMG_20230913_201441_521.JPG
+10-day-cultural-tour-015||A dzong and village under pink clouds|10-day-cultural-tour|culture/10 Days pic/IMG_20230913_201441_588 2.JPG
+10-day-cultural-tour-016||A temple tower on a hill in Punakha|10-day-cultural-tour|culture/10 Days pic/IMG_6397.jpg
+10-day-cultural-tour-017||A rainbow over a village in the hills|10-day-cultural-tour|culture/10 Days pic/IMG_6736.jpg
+10-day-cultural-tour-018||Punakha Dzong and yellow rice fields beside the river|10-day-cultural-tour druk-path-trek|culture/10 Days pic/IMG_6757.jpg
+10-day-cultural-tour-019||A dark river valley under heavy cloud|10-day-cultural-tour|culture/10 Days pic/IMG_7701.JPG
+10-day-cultural-tour-020||A misty green hillside with a farm road|10-day-cultural-tour|culture/10 Days pic/Picture1.png
+10-day-cultural-tour-021||A cook making buckwheat pancakes on a wood stove|10-day-cultural-tour trans-bhutan-trail|culture/10 Days pic/try%20Haap%20cuisine.jpg
+13-day-cultural-tour-001||An embroidered thangka behind an altar|13-day-cultural-tour|culture/13 days/20190219_091848.JPG
+13-day-cultural-tour-002||The Buddha Dordenma statue on its hill at dusk|13-day-cultural-tour|culture/13 days/20190628_193836-01-01.JPEG
+13-day-cultural-tour-003||Red-roofed houses in the Paro valley|13-day-cultural-tour|culture/13 days/20190706_170026.JPG
+13-day-cultural-tour-004||A line of travellers with arms outstretched in a green valley|13-day-cultural-tour|culture/13 days/20190817_202332.JPG
+13-day-cultural-tour-005||A family of four with Tiger's Nest behind|13-day-cultural-tour|culture/13 days/469AC6EA-988A-45E6-8557-317268569E0B.JPG
+13-day-cultural-tour-006||Craftsmen carving wood in a workshop|13-day-cultural-tour|culture/13 days/9914D828-F618-4CD0-9E5A-3E1EEB388CBF.JPG
+13-day-cultural-tour-007||Chortens in snow|13-day-cultural-tour|culture/13 days/D796D529-437B-42DB-95DB-760C9CC0B322-29894-00001283B369EE7C.JPG
+13-day-cultural-tour-008||A farmer in a barley field|13-day-cultural-tour|culture/13 days/DSC-3412.JPG
+13-day-cultural-tour-009||Evening light on a golden hillside|13-day-cultural-tour motorcycle-grand-tour|culture/13 days/DSC09669.JPG
+13-day-cultural-tour-010||A man and a child on a hilltop bench at sunset|13-day-cultural-tour|culture/13 days/IMG-20231005-WA0011.JPG
+13-day-cultural-tour-011||Hikers on a ridge under a wide sky|13-day-cultural-tour trans-bhutan-trail druk-path-trek|culture/13 days/IMG-20231023-WA0034.JPG
+13-day-cultural-tour-012||Two people laughing on a forest trail|13-day-cultural-tour trans-bhutan-trail|culture/13 days/IMG-20231102-WA0002.JPG
+13-day-cultural-tour-013||Two travellers on a boardwalk across a green valley|13-day-cultural-tour|culture/13 days/IMG-20231112-WA0004.JPG
+13-day-cultural-tour-014||A couple sitting beside a chorten at Dochu La|13-day-cultural-tour|culture/13 days/IMG_0099.jpg
+13-day-cultural-tour-015||A group on a high pass with distant snow peaks|13-day-cultural-tour trans-bhutan-trail|culture/13 days/IMG_0228.jpg
+13-day-cultural-tour-016||Two travellers at the viewpoint facing Tiger's Nest|13-day-cultural-tour|culture/13 days/IMG_0308.jpg
+13-day-cultural-tour-017||Three travellers sitting on the steps of a painted temple gate|13-day-cultural-tour trans-bhutan-trail|culture/13 days/IMG_0339.jpg
+13-day-cultural-tour-018||A group selfie across the river from Punakha Dzong|13-day-cultural-tour|culture/13 days/IMG_0581.HEIC
+13-day-cultural-tour-019||Two travellers with a masked dancer at a festival|13-day-cultural-tour trans-bhutan-trail|culture/13 days/IMG_0857.jpg
+13-day-cultural-tour-020||A line of snow peaks beyond forested ridges|13-day-cultural-tour|culture/13 days/IMG_0938.jpg
+13-day-cultural-tour-021||A large group in Bhutanese dress in a hotel lobby|13-day-cultural-tour|culture/13 days/IMG_1032.HEIC
+13-day-cultural-tour-022||Two travellers resting above a green valley|13-day-cultural-tour trans-bhutan-trail|culture/13 days/IMG_20230913_201441_739.JPG
+13-day-cultural-tour-023||Four people smiling above a river valley|13-day-cultural-tour trans-bhutan-trail|culture/13 days/IMG_4739.HEIC
+13-day-cultural-tour-024||Two monks playing long horns in a dzong courtyard|13-day-cultural-tour trans-bhutan-trail|culture/13 days/IMG_5159.heic
+13-day-cultural-tour-025||A family holding a framed painting|13-day-cultural-tour|culture/13 days/IMG_7521.JPG
+13-day-cultural-tour-026||Monastery windows looking over a sea of cloud|13-day-cultural-tour trans-bhutan-trail druk-path-trek|culture/13 days/IMG_9211.JPG
+13-day-cultural-tour-027||Three travellers on a suspension bridge with prayer flags|13-day-cultural-tour trans-bhutan-trail|culture/13 days/IMG_9287.JPG
+bhutan-freedom-cycling-001||Travellers at lunch around a long table outdoors|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_0860.jpg
+bhutan-freedom-cycling-002||A group sitting on a hillside above the valley|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_0867.jpg
+bhutan-freedom-cycling-003||Three cyclists stopped by a road sign|bhutan-freedom-cycling great-bhutan-bicycle-journey|cycling/12 days cycling Pic/IMG_0893.jpg
+bhutan-freedom-cycling-004||A cyclist on a bend beneath prayer flags|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_0902.jpg
+bhutan-freedom-cycling-005||Two cyclists on a road through tall forest|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_0921.jpg
+bhutan-freedom-cycling-006||Cyclists beside a painted gateway|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_0940.jpg
+bhutan-freedom-cycling-007||Three cyclists rounding a bend|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1007.jpg
+bhutan-freedom-cycling-008||Four travellers with Punakha Dzong behind|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1137.jpg
+bhutan-freedom-cycling-009||A roadside picnic for cyclists|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1159.jpg
+bhutan-freedom-cycling-010||A cyclist passing a roadside craft market|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1177.jpg
+bhutan-freedom-cycling-011||A cyclist on a farm track below a village|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1209.jpg
+bhutan-freedom-cycling-012||A cyclist passing market stalls hung with weavings|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1228.jpg
+bhutan-freedom-cycling-013||Travellers resting beside a white chorten|bhutan-freedom-cycling motorcycle-grand-tour|cycling/12 days cycling Pic/IMG_1256.jpg
+bhutan-freedom-cycling-014||A group sharing lunch at a long table outdoors|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1260.JPG
+bhutan-freedom-cycling-015||Two cyclists climbing a mountain road|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1308.jpg
+bhutan-freedom-cycling-016||A cycling group wrapped in coloured scarves|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1331.jpg
+bhutan-freedom-cycling-017||A cyclist passing tall white prayer flags|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1347.jpg
+bhutan-freedom-cycling-018||Cyclists on a tree-lined road below prayer flags|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1372.jpg
+bhutan-freedom-cycling-019||Travellers at a picnic table in the sun|bhutan-freedom-cycling|cycling/12 days cycling Pic/IMG_1381.jpg
+bhutan-freedom-cycling-020||Walkers crossing the open Phobjikha valley|bhutan-freedom-cycling great-bhutan-bicycle-journey short-hikes-in-bhutan|cycling/12 days cycling Pic/IMG_3903.JPG
+bhutan-freedom-cycling-021||Two cyclists under crossing lines of prayer flags|bhutan-freedom-cycling great-bhutan-bicycle-journey|cycling/12 days cycling Pic/IMG_3911.JPG
+hidden-trails-of-himalayas-001||Mountain bikers under a rainbow|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/1082709b-8798-4aee-8f72-c48f9bf4e0cc.JPG
+hidden-trails-of-himalayas-002||A mountain bike among wild flowers above a valley|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/1e17f88a-3d03-4794-b2ff-b4b384546210.JPG
+hidden-trails-of-himalayas-003||Mountain bikers in front of Punakha Dzong|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/7723e214-449e-4f24-8804-91d9210b9eae.JPG
+hidden-trails-of-himalayas-004||A mountain biker above a river valley|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/82796c12-b216-4f41-a38d-afc5aa66c9e4.JPG
+hidden-trails-of-himalayas-005||Riders in a misty forest carpeted with fallen red blossom|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/9e8be92e-1d39-418d-86e0-28189a30bfef.JPG
+hidden-trails-of-himalayas-006||Two mountain bikes against a wall below prayer flags|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/DSC08603.JPG
+hidden-trails-of-himalayas-007||Riders on a dark forest trail|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/DSC08626.JPG
+hidden-trails-of-himalayas-008||A rider entering a green forest trail|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/DSC08635.JPG
+hidden-trails-of-himalayas-009||A forest trail with a Keep Green sign|hidden-trails-of-himalayas trans-bhutan-trail|cycling/Hidden Trails Pics/DSC08657.JPG
+hidden-trails-of-himalayas-010||Two glasses raised above the lights of a town|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1444.JPG
+hidden-trails-of-himalayas-011||A rider and two walkers at a forest shelter|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1453.jpg
+hidden-trails-of-himalayas-012||A rider among mossy trees|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1466.jpg
+hidden-trails-of-himalayas-013||Riders resting on the forest floor|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1470.jpg
+hidden-trails-of-himalayas-014||Three riders crossing a green slope|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1479.jpg
+hidden-trails-of-himalayas-015||A smiling mountain biker on the trail|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1482.jpg
+hidden-trails-of-himalayas-016||A mountain biker coming down a grassy trail|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1486.jpg
+hidden-trails-of-himalayas-017||Two travellers with drinks beside prayer flags|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1487.jpg
+hidden-trails-of-himalayas-018||A traveller checking a phone at a rest stop|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1492.jpg
+hidden-trails-of-himalayas-019||A picnic among prayer flags beside a chorten|hidden-trails-of-himalayas trans-bhutan-trail|cycling/Hidden Trails Pics/IMG_1497.jpg
+hidden-trails-of-himalayas-020||A riding group above the Phobjikha valley|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1518.jpg
+hidden-trails-of-himalayas-021||A group photo on a hilltop in the sun|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1536.jpg
+hidden-trails-of-himalayas-022||Riders crossing dry grassland in Phobjikha|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1539.jpg
+hidden-trails-of-himalayas-023||A rider passing grazing cattle in an open valley|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_1551.jpg
+hidden-trails-of-himalayas-024||Riders and walkers among tree roots on a forest trail|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/IMG_3526.JPG
+hidden-trails-of-himalayas-025||A rider pausing above a wide valley|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/a4f37b14-f392-4d7c-9782-f43d40a3742a.JPG
+hidden-trails-of-himalayas-026||A mountain biker descending through forest|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/b62ca121-fa89-476e-9f8b-1269690a4a2a.JPG
+hidden-trails-of-himalayas-027||Riders resting beneath prayer flags|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/bcd50e95-2b50-4465-85d3-94b1098a9a47.JPG
+hidden-trails-of-himalayas-028||A mountain biker on a rough dirt slope|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/c4ef846b-61f0-49fe-aad0-375204c6f578.JPG
+hidden-trails-of-himalayas-029||Riders lined up at the start of a trail|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/d3a6bf99-ea6c-4ebe-a4e8-3bd918104252.JPG
+hidden-trails-of-himalayas-030||A rider on the bare ridges of a high valley|hidden-trails-of-himalayas|cycling/Hidden Trails Pics/fb01819f-a3be-40ad-887d-d59fb6dbe66b.JPG
+great-bhutan-bicycle-journey-001||Cyclists stopping to look at the snow peaks|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/20231025_125138.JPG
+great-bhutan-bicycle-journey-002||A rider crossing an open valley floor|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/20231028_154229.JPG
+great-bhutan-bicycle-journey-003||Cyclists passing a white chorten|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/20231030_090532.JPG
+great-bhutan-bicycle-journey-004||A rider on a narrow forest path|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG-5277.jpg
+great-bhutan-bicycle-journey-005||Two cyclists beneath coloured prayer flags|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_0004.HEIC
+great-bhutan-bicycle-journey-006||A cyclist passing a calf on a quiet road|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_0032.HEIC
+great-bhutan-bicycle-journey-007||A cyclist on a sunny valley road|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_0964.jpg
+great-bhutan-bicycle-journey-008||A cycling group in front of the chortens of Dochu La|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_20231027_222207_727.JPG
+great-bhutan-bicycle-journey-009||Cyclists resting by a white chorten|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_20231028_094440_563.JPG
+great-bhutan-bicycle-journey-010||Cyclists riding past the chortens at Dochu La|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_20231109_224036_348.JPG
+great-bhutan-bicycle-journey-011||A cyclist climbing past white prayer flags|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_20231109_224036_372.JPG
+great-bhutan-bicycle-journey-012||A path winding through a broad golden valley|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_20231109_224036_413.JPG
+great-bhutan-bicycle-journey-013||Cyclists on an unpaved mountain road|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_20231109_224036_479.JPG
+great-bhutan-bicycle-journey-014||A cyclist climbing a mountain road|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7577.jpg
+great-bhutan-bicycle-journey-015||A cycling group at a rest stop under prayer flags|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7578.JPG
+great-bhutan-bicycle-journey-016||Cyclists on a narrow road through bushes|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7581.jpg
+great-bhutan-bicycle-journey-017||A rider on a sandy forest road|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7594.jpg
+great-bhutan-bicycle-journey-018||A rider on a red dirt road in pine forest|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7599.jpg
+great-bhutan-bicycle-journey-019||A cyclist on a quiet forest road|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7614.jpg
+great-bhutan-bicycle-journey-020||Bikes resting beside a mountain road|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7618.JPG
+great-bhutan-bicycle-journey-021||Cyclists on a winding road through fir trees|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7625.jpg
+great-bhutan-bicycle-journey-022||A cyclist leaning into a bend|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7632.jpg
+great-bhutan-bicycle-journey-023||Two cyclists riding through a town|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7675.jpg
+great-bhutan-bicycle-journey-024||Cyclists resting by prayer flags on a mountain road|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7711.jpg
+great-bhutan-bicycle-journey-025||A cycling group at a roadside picnic|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7899.JPG
+great-bhutan-bicycle-journey-026||A row of road bikes along a railing|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7928.jpg
+great-bhutan-bicycle-journey-027||A cycling group beneath prayer flags|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_7942.jpg
+great-bhutan-bicycle-journey-028||A bike leaning on a fence beside farm fields|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_8781_jpg.JPG
+great-bhutan-bicycle-journey-029||A cyclist riding towards the camera past tall prayer flags|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_9879.HEIC
+great-bhutan-bicycle-journey-030||Cyclists riding through a village with cattle|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/IMG_9914.HEIC
+great-bhutan-bicycle-journey-031||Cyclists reading a wall plaque by the road|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/c0b0ebbe-32db-4e13-ba5d-3eeb5aee3aad.JPG
+great-bhutan-bicycle-journey-032||A cyclist on a high road above the clouds|great-bhutan-bicycle-journey|cycling/Timeless Bhutan pic/received_422222434848754 2.JPG
+short-hikes-in-bhutan-001||A dzong above the river|short-hikes-in-bhutan fly-fishing-tour|Hike/Short hikes pic/-DSC1552.JPG
+short-hikes-in-bhutan-002||Punakha Dzong across the river|short-hikes-in-bhutan fly-fishing-tour|Hike/Short hikes pic/-DSC1717.jpg
+short-hikes-in-bhutan-003||A farmer winnowing grain|short-hikes-in-bhutan|Hike/Short hikes pic/-DSC1814.JPG
+short-hikes-in-bhutan-004||A farmhouse reflected in a pond|short-hikes-in-bhutan|Hike/Short hikes pic/20181007_175933-01-01.JPEG
+short-hikes-in-bhutan-005||Tiger's Nest seen through mist|short-hikes-in-bhutan jomolhari-trek|Hike/Short hikes pic/20190905_121430.JPG
+short-hikes-in-bhutan-006||Two walkers in a green meadow under low cloud|short-hikes-in-bhutan|Hike/Short hikes pic/20230911_132643.JPG
+short-hikes-in-bhutan-007||A family sitting above a wide valley|short-hikes-in-bhutan|Hike/Short hikes pic/DSC00099.jpg
+short-hikes-in-bhutan-008||A traveller on a path through ripe rice fields|short-hikes-in-bhutan|Hike/Short hikes pic/IMG_3432 2.JPG
+short-hikes-in-bhutan-009||A traveller holding flowers in a garden|short-hikes-in-bhutan|Hike/Short hikes pic/IMG_3789 2.JPG
+short-hikes-in-bhutan-010||A group resting in a forest clearing|short-hikes-in-bhutan|Hike/Short hikes pic/IMG_6375.jpg
+short-hikes-in-bhutan-011||A group selfie below a steep rock face|short-hikes-in-bhutan snow-leopard-trek|Hike/Short hikes pic/IMG_7469.JPG
+short-hikes-in-bhutan-012||Khamsum Yuelley Namgyel temple above the Punakha valley|short-hikes-in-bhutan|Hike/Short hikes pic/IMG_8395.HEIC
+short-hikes-in-bhutan-013||A long bare ridge leading to distant snow peaks|short-hikes-in-bhutan trans-bhutan-trail|Hike/Short hikes pic/MarcusWestbergBhutanHiRes-29.jpg
+short-hikes-in-bhutan-014||Two children in Bhutanese dress among yellow flowers|short-hikes-in-bhutan|Hike/Short hikes pic/P1011728.JPG
+short-hikes-in-bhutan-015||Gangtey monastery under a cloudy sky|short-hikes-in-bhutan|Hike/Short hikes pic/PSX_20190331_180357-01.JPEG
+short-hikes-in-bhutan-016||A farmer in a field of ripe rice|short-hikes-in-bhutan|Hike/Short hikes pic/_DSC1382.JPG
+short-hikes-in-bhutan-017||A smiling monk with blue hills behind|short-hikes-in-bhutan|Hike/Short hikes pic/_DSC1659.JPG
+trans-bhutan-trail-001||Breakfast on a table overlooking a dzong|trans-bhutan-trail snowman-trek|Hike/Trans Bhutan Trail/481140277_1109406697655261_7997333553750920349_n.jpg
+trans-bhutan-trail-002||Last light over a dark hillside camp|trans-bhutan-trail jomolhari-trek snowman-trek|Hike/Trans Bhutan Trail/BD94969E-D2EC-4D9E-A6A1-08C4FB2ACA31.JPG
+trans-bhutan-trail-003||Two brown yaks on a green slope|trans-bhutan-trail bird-watching-tour dagala-thousand-lakes-trek|Hike/Trans Bhutan Trail/DSC01804 2.JPG
+trans-bhutan-trail-004||Women preparing green chillies|trans-bhutan-trail|Hike/Trans Bhutan Trail/Haa by Marcus Westberg10.jpg
+trans-bhutan-trail-005||Two hikers on a rock above blue ridges|trans-bhutan-trail dagala-thousand-lakes-trek|Hike/Trans Bhutan Trail/IMG_0377.JPG
+trans-bhutan-trail-006||Women dancing in purple and pink silk jackets|trans-bhutan-trail|Hike/Trans Bhutan Trail/IMG_1755.jpg
+trans-bhutan-trail-007||White chortens among autumn hills|trans-bhutan-trail|Hike/Trans Bhutan Trail/IMG_2105.JPG
+trans-bhutan-trail-008||Ripe rice terraces|trans-bhutan-trail|Hike/Trans Bhutan Trail/IMG_4529.HEIF
+trans-bhutan-trail-009||A group of walkers in a forest of fallen leaves|trans-bhutan-trail|Hike/Trans Bhutan Trail/IMG_6571.jpg
+trans-bhutan-trail-010||A dzong window above a sea of cloud|trans-bhutan-trail|Hike/Trans Bhutan Trail/IMG_7590_jpg.JPG
+trans-bhutan-trail-011||Three travellers on a wall below Punakha Dzong|trans-bhutan-trail|Hike/Trans Bhutan Trail/IMG_7722.jpg
+trans-bhutan-trail-012||Three travellers under a jacaranda tree|trans-bhutan-trail|Hike/Trans Bhutan Trail/IMG_7726 2.jpg
+trans-bhutan-trail-013||Walkers on a narrow forest trail|trans-bhutan-trail|Hike/Trans Bhutan Trail/IMG_7747 2.jpg
+trans-bhutan-trail-014||A walker beside a river and village|trans-bhutan-trail|Hike/Trans Bhutan Trail/IMG_7791.JPG
+trans-bhutan-trail-015||A walker resting among yellow shrubs above the valley|trans-bhutan-trail|Hike/Trans Bhutan Trail/IMG_7826.jpg
+trans-bhutan-trail-016||A traditional farmhouse with drying crops|trans-bhutan-trail|Hike/Trans Bhutan Trail/IMG_8250.JPEG
+trans-bhutan-trail-017||Green rice terraces under low cloud|trans-bhutan-trail|Hike/Trans Bhutan Trail/Mongar and Dametshi 110723 by Amp Sripimanwat-30.jpg
+trans-bhutan-trail-018||Farmers planting rice in flooded fields|trans-bhutan-trail|Hike/Trans Bhutan Trail/Mongar and Dametshi 110723 by Amp Sripimanwat-39.jpg
+trans-bhutan-trail-019||Cherry blossom beside a temple|trans-bhutan-trail|Hike/Trans Bhutan Trail/birum-dogiz-4032x3024.jpg
+motorcycle-grand-tour-001||Two motorcyclists stopped on the road|motorcycle-grand-tour|Motorbike/Moto Pic/By Leewang Tobgay, President, The Badgers Motorcycle Club 25-2.PNG
+motorcycle-grand-tour-002||A motorcyclist on a straight valley road|motorcycle-grand-tour|Motorbike/Moto Pic/DSC02026.JPG
+motorcycle-grand-tour-003||A farmhouse among fields and forest|motorcycle-grand-tour|Motorbike/Moto Pic/DSC08597.JPG
+motorcycle-grand-tour-004||Four riders outside a stone building|motorcycle-grand-tour|Motorbike/Moto Pic/IMG_0602.JPG
+motorcycle-grand-tour-005||Two touring motorcycles parked on the grass|motorcycle-grand-tour|Motorbike/Moto Pic/IMG_0606.jpg
+motorcycle-grand-tour-006||A rider with motorcycles beside a chorten|motorcycle-grand-tour|Motorbike/Moto Pic/IMG_0688.jpg
+motorcycle-grand-tour-007||A motorcyclist on a country road through forest|motorcycle-grand-tour|Motorbike/Moto Pic/IMG_0697.jpg
+motorcycle-grand-tour-008||A riding group in a stone courtyard|motorcycle-grand-tour|Motorbike/Moto Pic/IMG_0735.JPG
+motorcycle-grand-tour-009||Riders together outside a traditional house|motorcycle-grand-tour|Motorbike/Moto Pic/IMG_0736.JPG
+motorcycle-grand-tour-010||Riders serving themselves lunch|motorcycle-grand-tour|Motorbike/Moto Pic/IMG_0781.jpg
+motorcycle-grand-tour-011||A table of Bhutanese dishes set out for riders|motorcycle-grand-tour fly-fishing-tour|Motorbike/Moto Pic/IMG_0782.jpg
+motorcycle-grand-tour-012||Three riders with Tiger's Nest behind|motorcycle-grand-tour|Motorbike/Moto Pic/IMG_0790.JPG
+motorcycle-grand-tour-013||A rider on a motorcycle beneath prayer flags|motorcycle-grand-tour|Motorbike/Moto Pic/IMG_5896.HEIC
+motorcycle-grand-tour-014||A motorcyclist on a forest bend|motorcycle-grand-tour|Motorbike/Moto Pic/IMG_5922.HEIC
+bird-watching-tour-001||A red sunbird on a branch|bird-watching-tour|Special intrest tour/Bird Pic/279275829_2518402144961624_159654994269254294_n.jpg
+bird-watching-tour-002||A butterfly on an orange flower|bird-watching-tour|Special intrest tour/Bird Pic/DSC-3360.JPG
+bird-watching-tour-003||White wildflowers against a dark background|bird-watching-tour nub-tshonapata-trek|Special intrest tour/Bird Pic/DSC09208.JPG
+bird-watching-tour-004||A grey langur sitting on the ground|bird-watching-tour|Special intrest tour/Bird Pic/DSC09943.JPG
+bird-watching-tour-005||A walker on a trail between pink rhododendrons|bird-watching-tour|Special intrest tour/Bird Pic/IMG-4405.JPG
+bird-watching-tour-006||An orange butterfly on a purple flower|bird-watching-tour nub-tshonapata-trek|Special intrest tour/Bird Pic/IMG_9813.JPG
+bird-watching-tour-007||A black and white wagtail on a post|bird-watching-tour|Special intrest tour/Bird Pic/Wangdue by Marcus Westberg52.jpg
+bird-watching-tour-008||A brown laughingthrush in a mossy tree|bird-watching-tour|Special intrest tour/Bird Pic/caryl.christian-17997663859683411.jpg
+bird-watching-tour-009||A blue rock thrush on a branch|bird-watching-tour|Special intrest tour/Bird Pic/rsheel-18002687824691647.jpg
+bird-watching-tour-010||A great hornbill in a flowering tree|bird-watching-tour|Special intrest tour/Bird Pic/zhemgang attractions header.jpg
+bird-watching-tour-011||A great hornbill eating red blossoms|bird-watching-tour|Special intrest tour/Bird Pic/zhemgang5.jpg
+fly-fishing-tour-001||A river winding through green hills|fly-fishing-tour|Special intrest tour/Flyfishing pic/IMG_20180905_200656_431.JPG
+fly-fishing-tour-002||Two anglers walking through a meadow|fly-fishing-tour|Special intrest tour/Flyfishing pic/by Ugyen Wangchuk14.JPG
+fly-fishing-tour-003||A raft being launched on a wide brown river|fly-fishing-tour|Special intrest tour/Flyfishing pic/by Ugyen Wangchuk3.JPG
+fly-fishing-tour-004||Hands holding a mahseer above the water|fly-fishing-tour|Special intrest tour/Flyfishing pic/by Ugyen Wangchuk45.JPG
+fly-fishing-tour-005||An angler waiting on a sandy riverbank|fly-fishing-tour|Special intrest tour/Flyfishing pic/by Ugyen Wangchuk6.JPG
+fly-fishing-tour-006||Rafters setting out on a wide river|fly-fishing-tour|Special intrest tour/Flyfishing pic/by Ugyen Wangchuk8.JPG
+fly-fishing-tour-007||River bends and low cloud in the Punakha valley|fly-fishing-tour|Special intrest tour/Flyfishing pic/wangdi-dzong-1024x492.jpg
+dagala-thousand-lakes-trek-001||Scattered farms on a green hillside|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/DSC01774.JPG
+dagala-thousand-lakes-trek-002||Yaks grazing on a high pasture|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/DSC01799.JPG
+dagala-thousand-lakes-trek-003||A yak on a stony green slope|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/DSC01807.JPG
+dagala-thousand-lakes-trek-004||Stone ruins on high moorland|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/DSC01810 2.JPG
+dagala-thousand-lakes-trek-005||A green lake below dark crags|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/DSC01815.JPG
+dagala-thousand-lakes-trek-006||A trekker on bare ground below the clouds|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/DSC01820 2.JPG
+dagala-thousand-lakes-trek-007||A high lake with snow on the far slopes|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/DSC01823.JPG
+dagala-thousand-lakes-trek-008||A wide bare plateau with snow peaks on the horizon|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/DSC01868 3.JPG
+dagala-thousand-lakes-trek-009||A valley of brown moorland below rocky hills|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/DSC01892.JPG
+dagala-thousand-lakes-trek-010||Blue ridges falling away to a green valley|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/DSC01897 2.JPG
+dagala-thousand-lakes-trek-011||A group resting by their camp on a high slope|dagala-thousand-lakes-trek nub-tshonapata-trek|TREKKING/Dagala Trek/DSC01918.JPG
+dagala-thousand-lakes-trek-012||Three trekkers beside a mountain lake|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/FullSizeRender 2.JPG
+dagala-thousand-lakes-trek-013||A trekking group at the edge of the forest|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/FullSizeRender 3.JPG
+dagala-thousand-lakes-trek-014||Golden light over a high valley|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/FullSizeRender 4.JPG
+dagala-thousand-lakes-trek-015||Trekkers under a line of prayer flags|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/FullSizeRender.JPG
+dagala-thousand-lakes-trek-016||Four trekkers beneath flags in pine forest|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0294.jpg
+dagala-thousand-lakes-trek-017||Travellers beside a white chorten and a painted wall|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0303.jpg
+dagala-thousand-lakes-trek-018||A trekker among yellow flowers below the clouds|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0309.jpg
+dagala-thousand-lakes-trek-019||A river winding through a green valley|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0330.jpg
+dagala-thousand-lakes-trek-020||Travellers with a dog beside a dzong wall|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0334.jpg
+dagala-thousand-lakes-trek-021||Travellers at tea in a painted room|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0351.JPG
+dagala-thousand-lakes-trek-022||Lit tents at dusk below dark hills|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0365.JPG
+dagala-thousand-lakes-trek-023||A blue tent glowing at night|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0379.jpg
+dagala-thousand-lakes-trek-024||Two trekkers resting on a grassy slope|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0397.JPG
+dagala-thousand-lakes-trek-025||A trekker looking down to a mountain lake|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0409.JPG
+dagala-thousand-lakes-trek-026||An orange sunset over layered hills|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0427.JPG
+dagala-thousand-lakes-trek-027||A trekker with a dog on the rocks|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0448.JPG
+dagala-thousand-lakes-trek-028||Trekkers resting on a rocky slope|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_0452.JPG
+dagala-thousand-lakes-trek-029||An orange tent glowing at night|dagala-thousand-lakes-trek jomolhari-trek snow-leopard-trek|TREKKING/Dagala Trek/IMG_5662.JPG
+dagala-thousand-lakes-trek-030||Two travellers on a suspension bridge|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_7864.jpg
+dagala-thousand-lakes-trek-031||Two trekkers above a mountain lake|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_7928 2.jpg
+dagala-thousand-lakes-trek-032||Tents under a starry sky|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_7990.JPG
+dagala-thousand-lakes-trek-033||A lit tent and lantern on a dark night|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_8023.JPG
+dagala-thousand-lakes-trek-034||A celebration cake with a photo of the trek|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_8033.JPG
+dagala-thousand-lakes-trek-035||Trekkers and crew sharing a cake after the trek|dagala-thousand-lakes-trek|TREKKING/Dagala Trek/IMG_8040.JPG
+druk-path-trek-001||A campfire beside a lit tent under the peaks|druk-path-trek|TREKKING/Drukpath Picture/02ce62be-bf85-4b74-9497-bcd4fda09d40.JPG
+druk-path-trek-002||A trekking group on a rocky pass|druk-path-trek|TREKKING/Drukpath Picture/20191006_130315.JPG
+druk-path-trek-003||Tents by a stone hut under the stars|druk-path-trek|TREKKING/Drukpath Picture/31461AFC-D57D-4F60-BBAF-02FFA524678A.JPG
+druk-path-trek-004||Sunrise behind a small chorten above the clouds|druk-path-trek|TREKKING/Drukpath Picture/34290108-8FFD-4A5E-B4AA-ACB9D1224D17.JPG
+druk-path-trek-005||Snow peaks seen from a high ridge|druk-path-trek|TREKKING/Drukpath Picture/7442f376-4b86-4937-b021-7d13d5044a72.JPG
+druk-path-trek-006||A trekker with arms out on a rocky summit|druk-path-trek|TREKKING/Drukpath Picture/7e86e7ce-8023-4151-9fec-fe99b8ea7758.JPG
+druk-path-trek-007||A trekker at lunch on a grassy slope|druk-path-trek|TREKKING/Drukpath Picture/9166CCED-D408-41B1-AB58-4848CD187FB9.JPG
+druk-path-trek-008||Walking boots resting in a meadow of flowers|druk-path-trek nub-tshonapata-trek|TREKKING/Drukpath Picture/IMG_0040 2.JPG
+druk-path-trek-009||Clouds filling the valleys at sunset|druk-path-trek|TREKKING/Drukpath Picture/IMG_20180708_231826_399.JPG
+druk-path-trek-010||Two horses grazing on a green ridge|druk-path-trek nub-tshonapata-trek|TREKKING/Drukpath Picture/IMG_20180804_162140_452.JPG
+druk-path-trek-011||Red wildflowers on high moorland|druk-path-trek|TREKKING/Drukpath Picture/IMG_20180812_094910_318.JPG
+druk-path-trek-012||Pots of Bhutanese food seen from above|druk-path-trek|TREKKING/Drukpath Picture/IMG_3500.jpg
+druk-path-trek-013||A stone cairn in front of snow mountains|druk-path-trek|TREKKING/Drukpath Picture/IMG_4287.jpg
+druk-path-trek-014||A white yak below bare slopes|druk-path-trek|TREKKING/Drukpath Picture/IMG_7078.jpg
+druk-path-trek-015||A chorten wrapped in prayer flags on a summit|druk-path-trek|TREKKING/Drukpath Picture/IMG_7448.JPG
+druk-path-trek-016||A green tent at sunset|druk-path-trek nub-tshonapata-trek|TREKKING/Drukpath Picture/IMG_8021.JPG
+druk-path-trek-017||Snow peaks framed by pine trees|druk-path-trek|TREKKING/Drukpath Picture/Jomolhari.jpg
+druk-path-trek-018||A lodge among trees|druk-path-trek|TREKKING/Drukpath Picture/Overview-1.jpg
+druk-path-trek-019||Phajoding monastery with frost on the ground|druk-path-trek|TREKKING/Drukpath Picture/Phajoding.jpg
+druk-path-trek-020||A trekker on a snowy outcrop above the valley|druk-path-trek|TREKKING/Drukpath Picture/f86afae7-f2ed-455d-a2bd-9fe881e6467f.JPG
+druk-path-trek-021||A chorten seen through a dark window|druk-path-trek|TREKKING/Drukpath Picture/received_2178975439048927.JPEG
+jomolhari-trek-001||A white dzong among trees|jomolhari-trek|TREKKING/Jhomolhari trek pic/DSC-1372.jpg
+jomolhari-trek-002||Jomolhari lit between two dark slopes|jomolhari-trek|TREKKING/Jhomolhari trek pic/DSC00021.JPG
+jomolhari-trek-003||A long lake between steep slopes|jomolhari-trek snow-leopard-trek|TREKKING/Jhomolhari trek pic/DSC00036.JPG
+jomolhari-trek-004||A yak on the trail above a blue lake|jomolhari-trek snowman-trek|TREKKING/Jhomolhari trek pic/DSC08695 2.JPG
+jomolhari-trek-005||A yak beside a stone hut|jomolhari-trek snow-leopard-trek snowman-trek|TREKKING/Jhomolhari trek pic/DSC08716.JPG
+jomolhari-trek-006||A trail over snowy rocks|jomolhari-trek snow-leopard-trek snowman-trek|TREKKING/Jhomolhari trek pic/DSC09302.JPG
+jomolhari-trek-007||Snow peaks above a still mountain lake|jomolhari-trek snow-leopard-trek|TREKKING/Jhomolhari trek pic/IMG-1910.JPG
+jomolhari-trek-008||A sheer wall of snow and ice|jomolhari-trek|TREKKING/Jhomolhari trek pic/IMG_0976.heic
+jomolhari-trek-009||Three stone chortens below cloudy peaks|jomolhari-trek|TREKKING/Jhomolhari trek pic/IMG_20180813_125442_020.JPG
+jomolhari-trek-010||A wide view of brown valleys and snow ridges|jomolhari-trek|TREKKING/Jhomolhari trek pic/IMG_4345.jpg
+jomolhari-trek-011||A trekking group on a forest path|jomolhari-trek snow-leopard-trek|TREKKING/Jhomolhari trek pic/IMG_7547.jpg
+jomolhari-trek-012||A trekker at a table of hot food|jomolhari-trek|TREKKING/Jhomolhari trek pic/IMG_7558.JPG
+jomolhari-trek-013||Bikes resting beside a mountain road|jomolhari-trek|TREKKING/Jhomolhari trek pic/IMG_7618 2.jpg
+jomolhari-trek-014||A trekker among red rhododendrons|jomolhari-trek|TREKKING/Jhomolhari trek pic/IMG_7644.jpg
+jomolhari-trek-015||A walker on a valley road under big clouds|jomolhari-trek|TREKKING/Jhomolhari trek pic/IMG_7829.JPG
+jomolhari-trek-016||Trekkers having tea in the sun beside their tents|jomolhari-trek snow-leopard-trek|TREKKING/Jhomolhari trek pic/IMG_8220 2.jpg
+jomolhari-trek-017||A cook preparing food in a blue tent|jomolhari-trek snow-leopard-trek|TREKKING/Jhomolhari trek pic/IMG_8440.jpg
+jomolhari-trek-018||A pie baking in a camp pot|jomolhari-trek snow-leopard-trek|TREKKING/Jhomolhari trek pic/IMG_8441 2.JPG
+snow-leopard-trek-001||A village below cloudy snow mountains|snow-leopard-trek snowman-trek|TREKKING/Laya gasa trek pic/20230720_181337.JPG
+snow-leopard-trek-002||A grassy plain below bare mountains|snow-leopard-trek|TREKKING/Laya gasa trek pic/2BB8B861-6B66-40CF-A2D7-F8F4F3796E81-11972-000007FC8C28FFFB.JPG
+snow-leopard-trek-003||A river below a glaciated mountain|snow-leopard-trek snowman-trek|TREKKING/Laya gasa trek pic/DSC08857.JPG
+snow-leopard-trek-004||Travellers at a farmhouse meal on the floor|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_0056 2.JPG
+snow-leopard-trek-005||Blue sheep below a huge snow peak|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_0577 2.HEIC
+snow-leopard-trek-006||A lake and snow peaks from a snowy pass|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_4013.jpg
+snow-leopard-trek-007||Snow peaks across a deep valley|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_4271.jpg
+snow-leopard-trek-008||A trekker with a birthday cake in the dining tent|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_6889.JPG
+snow-leopard-trek-009||Jomolhari under passing cloud|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_6894.jpg
+snow-leopard-trek-010||Trekkers setting out across a frosty meadow|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_6896.jpg
+snow-leopard-trek-011||Trekkers on a stony trail below snow peaks|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_6905.jpg
+snow-leopard-trek-012||A trekker on a gravel slope below snowy ridges|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_6920.jpg
+snow-leopard-trek-013||Two trekkers climbing a steep snow slope|snow-leopard-trek snowman-trek|TREKKING/Laya gasa trek pic/IMG_6930.jpg
+snow-leopard-trek-014||Two trekkers crossing an open snowfield|snow-leopard-trek snowman-trek|TREKKING/Laya gasa trek pic/IMG_6933.jpg
+snow-leopard-trek-015||A trekker at the edge of a snowfield|snow-leopard-trek snowman-trek|TREKKING/Laya gasa trek pic/IMG_6935.jpg
+snow-leopard-trek-016||A wooden bridge below snow mountains|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_6955.JPG
+snow-leopard-trek-017||Trekkers at a camp below misty peaks|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_7093.jpg
+snow-leopard-trek-018||Two trekkers on a stony hillside in mist|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_7177.JPG
+snow-leopard-trek-019||A trekker with arms raised on a high pass|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_7186.jpg
+snow-leopard-trek-020||A plate of trek food in front of the mountains|snow-leopard-trek snowman-trek|TREKKING/Laya gasa trek pic/IMG_7194.JPG
+snow-leopard-trek-021||Two trekkers at camp below snow peaks|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_7230.jpg
+snow-leopard-trek-022||A trekker standing on a stony riverbed|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_7267.jpg
+snow-leopard-trek-023||A trekking group and crew by a prayer pole|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_7339.jpg
+snow-leopard-trek-024||A trekker beside an orange tent below a snow peak|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_8243 2.jpg
+snow-leopard-trek-025||Four trekkers at a stone shelter facing snow peaks|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_8684.jpg
+snow-leopard-trek-026||A horseman tending a white horse below snow peaks|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_8699.jpg
+snow-leopard-trek-027||A horseman leading a pack horse over stony ground|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_8719.jpg
+snow-leopard-trek-028||A trekking group with poles at the start of the trail|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_8931.jpg
+snow-leopard-trek-029||A trekker laughing beside a decorated cake|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_9003.jpg
+snow-leopard-trek-030||Trekkers cheering below a great snow peak|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_9119.jpg
+snow-leopard-trek-031||Trekkers on a path through golden trees|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_9128.JPG
+snow-leopard-trek-032||A cake showing a photo of the trekking group|snow-leopard-trek snowman-trek|TREKKING/Laya gasa trek pic/IMG_9280.jpg
+snow-leopard-trek-033||A man carrying a woven basket towards a farmhouse|snow-leopard-trek|TREKKING/Laya gasa trek pic/IMG_9307 2.JPG
+nub-tshonapata-trek-001||A black dog lying among pink flowers|nub-tshonapata-trek|TREKKING/Nubtshonpata pics/DSC09200.JPG
+nub-tshonapata-trek-002||A red and white tent on a green ridge|nub-tshonapata-trek|TREKKING/Nubtshonpata pics/DSC09236.JPG
+nub-tshonapata-trek-003||Green hills in evening light|nub-tshonapata-trek|TREKKING/Nubtshonpata pics/DSC09241.JPG
+nub-tshonapata-trek-004||A yak and calf in a green meadow|nub-tshonapata-trek|TREKKING/Nubtshonpata pics/DSC09264.JPG
+nub-tshonapata-trek-005||A trekker crossing a wide green slope|nub-tshonapata-trek|TREKKING/Nubtshonpata pics/IMG_5215.JPG
+nub-tshonapata-trek-006||A trekker with a full backpack on a grassy hill|nub-tshonapata-trek|TREKKING/Nubtshonpata pics/IMG_9780.JPG
+nub-tshonapata-trek-007||A dog resting on a flowery hillside|nub-tshonapata-trek|TREKKING/Nubtshonpata pics/IMG_9797.JPG
+nub-tshonapata-trek-008||A wooden cabin below forested hills|nub-tshonapata-trek|TREKKING/Nubtshonpata pics/IMG_9803.JPG
+nub-tshonapata-trek-009||Golden slopes above a blue valley|nub-tshonapata-trek|TREKKING/Nubtshonpata pics/IMG_9854.JPG
+snowman-trek-001||Rocky slopes facing a wall of snow mountains|snowman-trek|TREKKING/snowman trek/20230531_150426.jpg
+snowman-trek-002||A snow peak above a rocky valley|snowman-trek|TREKKING/snowman trek/DSC08851.JPG
+snowman-trek-003||A glacier lake below snow peaks|snowman-trek|TREKKING/snowman trek/DSC09335.JPG
+snowman-trek-004||Trails of torchlight around a camp at night|snowman-trek|TREKKING/snowman trek/DSC09349.JPG
+snowman-trek-005||Snow mountains at the head of a valley|snowman-trek|TREKKING/snowman trek/DSC09368.jpg
+snowman-trek-006||A snow peak at the end of a gorge|snowman-trek|TREKKING/snowman trek/F2A6A990-7524-4A6E-9138-BBF8FE10A8AE-5249-000004C26A427DBD.JPG
+snowman-trek-007||A Layap girl in a pointed bamboo hat|snowman-trek|TREKKING/snowman trek/IMG_0875.jpg
+snowman-trek-008||A small child in a wool jumper|snowman-trek|TREKKING/snowman trek/IMG_1478.jpg
+snowman-trek-009||A young girl in highland dress on a stone path|snowman-trek|TREKKING/snowman trek/IMG_4084.JPG
+snowman-trek-010||Flasks and cups set out in front of snow mountains|snowman-trek|TREKKING/snowman trek/IMG_4380.jpg
+snowman-trek-011||A blue tent glowing in the dark|snowman-trek|TREKKING/snowman trek/IMG_4453.JPG
+snowman-trek-012||Tents lit up below a snow mountain at night|snowman-trek|TREKKING/snowman trek/IMG_4494.jpg
+snowman-trek-013||Two trekkers at dinner in the dining tent|snowman-trek|TREKKING/snowman trek/IMG_4495.jpg
+snowman-trek-014||A trekker resting on a rock with snow peaks behind|snowman-trek|TREKKING/snowman trek/IMG_4530.jpg
+snowman-trek-015||A loaded pack horse crossing boulders below snow peaks|snowman-trek|TREKKING/snowman trek/IMG_4554.JPG
+snowman-trek-016||Green tents in a wide misty valley|snowman-trek|TREKKING/snowman trek/IMG_4649.JPG
+snowman-trek-017||A river winding through a high valley towards snow peaks|snowman-trek|TREKKING/snowman trek/IMG_4656.jpg
+snowman-trek-018||A lake below a snow-streaked slope|snowman-trek|TREKKING/snowman trek/IMG_4663.jpg
+snowman-trek-019||A highland house with fresh snow|snowman-trek|TREKKING/snowman trek/IMG_4732.jpg
+snowman-trek-020||A trekking group standing in snow|snowman-trek|TREKKING/snowman trek/IMG_4763.JPG
+snowman-trek-021||A valley of snow leading to sharp peaks|snowman-trek|TREKKING/snowman trek/IMG_4770.jpg
+snowman-trek-022||Trekkers in snow below a white ridge|snowman-trek|TREKKING/snowman trek/IMG_4784.jpg
+snowman-trek-023||A blue tent beside a lake in black and white|snowman-trek|TREKKING/snowman trek/IMG_6517.HEIC
+snowman-trek-024||A trekker looking up at dark snowy peaks|snowman-trek|TREKKING/snowman trek/IMG_6912.jpg
+snowman-trek-025||Two trekkers beside a cairn covered in prayer flags|snowman-trek|TREKKING/snowman trek/IMG_8299 2.jpg
+snowman-trek-026||An orange tent below a dark mountain wall|snowman-trek|TREKKING/snowman trek/IMG_8772.jpg
+snowman-trek-027||A trekking group below a wall of snow peaks|snowman-trek|TREKKING/snowman trek/IMG_8808.jpg
+snowman-trek-028||Trekkers at dinner in a blue tent|snowman-trek|TREKKING/snowman trek/IMG_9226 2.jpg
+snowman-trek-029||A highland village behind pink flowers|snowman-trek|TREKKING/snowman trek/received_2168390456764135.JPEG
+snowman-trek-030||Two blue lakes in a steep valley below a white peak|snowman-trek|TREKKING/snowman trek/DSC08704.ARW

@@ -16,6 +16,41 @@ if (WHATSAPP) {
   document.body.append(a);
 }
 
+/* languages: Google Translate is only loaded once a visitor opens the language menu, or has already chosen a language */
+const lang = $(".lang"), langb = $(".langb"), langp = $(".langp"), said = $(".langs"), chosen = () => /(?:^|; )googtrans=\/[^/]+\/(?!en(?:;|$))[^;]+/.test(document.cookie);
+/* English names are kept before anything is translated: the flight maps and the enquiry email need them */
+$$("option, tbody tr").forEach(e => e.dataset.en = (e.cells ? e.cells[0] : e).textContent);
+let asked = false;
+const translator = () => {
+  if (asked) return; asked = true; said.textContent = "Loading languages…";
+  const fail = () => { if ($(".goog-te-combo")) return; asked = false; said.textContent = "Translation could not be loaded. Please check your connection and try again."; };
+  window.googleTranslateElementInit = () => {
+    new google.translate.TranslateElement({ pageLanguage: "en", autoDisplay: false }, "gt");
+    let n = 0; const wait = setInterval(() => {
+      const s = $(".goog-te-combo"); if ((!s || s.options.length < 2) && n++ < 60) return;
+      clearInterval(wait); if (!s) return fail();
+      s.setAttribute("aria-label", "Choose a language"); said.textContent = "Automatic translation by Google.";
+      s.addEventListener("change", () => $(".langx").hidden = false);
+    }, 150);
+  };
+  document.head.append(Object.assign(document.createElement("script"), { src: "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit", onerror: fail }));
+};
+const langs = open => { langp.hidden = !open; langb.setAttribute("aria-expanded", open); if (open) { translator(); if (nav.classList.contains("open")) burger.click(); } };
+langb.addEventListener("click", () => langs(langp.hidden));
+/* the button shows the short name of the language in use: EN, FR, ZH */
+const short = code => { const c = (code || "en").split("-")[0].toUpperCase(); $("span", langb).textContent = c; langb.setAttribute("aria-label", "Language, " + c); };
+short((document.cookie.match(/(?:^|; )googtrans=\/[^/]+\/([^;]+)/) || [])[1]);
+langp.addEventListener("change", e => { if (e.target.matches("select")) short(e.target.value); });
+burger.addEventListener("click", () => { if (nav.classList.contains("open")) langs(false); });
+document.addEventListener("click", e => { if (!lang.contains(e.target)) langs(false); });
+lang.addEventListener("keydown", e => { if (e.key === "Escape" && !langp.hidden) { langs(false); langb.focus(); } });
+$(".langx").addEventListener("click", () => {
+  const parts = location.hostname.split("."), gone = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+  document.cookie = gone; parts.forEach((_, i) => { const d = parts.slice(i).join("."); document.cookie = `${gone}; domain=${d}`; document.cookie = `${gone}; domain=.${d}`; });
+  location.reload();
+});
+if (chosen()) { $(".langx").hidden = false; translator(); }
+
 /* homepage film: visitors can pause it, and it stays still for people who ask their device for less motion */
 const film = $(".hero video"), vid = $(".vid");
 if (film) {
@@ -43,19 +78,53 @@ if (tabs.length) {
 /* flights page: choosing an airport on a map keeps only its route and marks its line in the table */
 const trace = (sec, city) => {
   $("svg", $(".airmap", sec)).classList.toggle("traced", !!city);
-  $$(".airmap [data-to]", sec).forEach(p => p.classList.toggle("hit", !!city && p.dataset.to.includes(city)));
+  $$(".airmap [data-to]", sec).forEach(p => p.classList.toggle("hit", !!city && p.dataset.to.split("|").includes(city)));
   $$(".spot[data-city]", sec).forEach(g => { const on = g.dataset.city === city; g.classList.toggle("hit", on); g.setAttribute("aria-pressed", on); });
-  $$("tbody tr", sec).forEach(r => r.classList.toggle("hit", !!city && r.cells[0].textContent === city));
+  $$("tbody tr", sec).forEach(r => r.classList.toggle("hit", !!city && r.dataset.en === city));
 };
-$$(".spot[data-city]").forEach(g => {
-  const sec = g.closest("section"), go = () => trace(sec, g.classList.contains("hit") ? "" : g.dataset.city);
-  g.addEventListener("click", go);
-  g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
-});
-/* flights page: show the routes of one airline */
-$$(".tabs.air button").forEach((b, _, all) => b.addEventListener("click", () => {
-  all.forEach(x => x.setAttribute("aria-pressed", x === b)); $("#international").dataset.show = b.dataset.air; trace($("#international"));
-}));
+/* international map and list: pointing to a city traces its route, a click or tap keeps it */
+const intl = $("#international");
+if (intl) {
+  let kept = ""; const keep = city => { kept = kept === city ? "" : city; trace(intl, kept); };
+  const hover = (el, city) => { el.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") trace(intl, city); }); el.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") trace(intl, kept); }); };
+  $$("tbody tr", intl).forEach(r => { hover(r, r.dataset.en); $(".city", r).addEventListener("click", () => keep(r.dataset.en)); });
+  $$(".spot[data-city]", intl).forEach(g => {
+    hover(g, g.dataset.city); g.addEventListener("click", () => keep(g.dataset.city));
+    g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); keep(g.dataset.city); } });
+  });
+  /* show the routes of one airline */
+  $$(".tabs.air button").forEach((b, _, all) => b.addEventListener("click", () => {
+    all.forEach(x => x.setAttribute("aria-pressed", x === b)); intl.dataset.show = b.dataset.air; kept = ""; trace(intl, "");
+  }));
+}
+/* flights page, map of Bhutan: a card opens beside a place when it is pointed to; a click or tap keeps it open */
+const pop = $(".pop");
+if (pop) {
+  const stage = pop.parentElement, sec = stage.closest("section"); let kept = null, timer;
+  const shut = () => { clearTimeout(timer); kept = null; pop.hidden = true; trace(sec, ""); $$(".spot", sec).forEach(g => g.classList.remove("open")); };
+  const open = g => {
+    clearTimeout(timer); const city = g.dataset.city;
+    $$("[data-for]", pop).forEach(d => d.hidden = d.dataset.for !== city); pop.hidden = false;
+    trace(sec, city === "Paro" ? "" : city); $$(".spot", sec).forEach(x => x.classList.toggle("open", x === g));
+    const s = stage.getBoundingClientRect(), d = $(".dot", g).getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight, x = d.left + d.width / 2 - s.left, y = d.top + d.height / 2 - s.top, gap = d.width / 2 + 14, side = Math.max(gap, $("text", g).getBoundingClientRect().width / 2 + 10);
+    const beside = x + side + w <= s.width ? x + side : x - side - w >= 0 ? x - side - w : null;
+    pop.style.left = `${beside ?? Math.max(0, Math.min(x - w / 2, s.width - w))}px`;
+    pop.style.top = `${beside === null ? (y - gap - h >= 0 ? y - gap - h : y + gap) : Math.max(0, Math.min(y - h * .78, s.height - h))}px`;
+  };
+  const leave = () => { clearTimeout(timer); timer = setTimeout(() => kept ? open(kept) : shut(), 220); };
+  $$(".spot[data-city]", stage).forEach(g => {
+    const go = () => { if (kept === g) shut(); else { open(g); kept = g; } };
+    g.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") open(g); });
+    g.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") leave(); });
+    g.addEventListener("click", go);
+    g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+  });
+  pop.addEventListener("pointerenter", () => clearTimeout(timer)); pop.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") leave(); });
+  $("button", pop).addEventListener("click", shut);
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !pop.hidden) shut(); });
+  document.addEventListener("click", e => { if (kept && !e.target.closest(".pop, .spot")) shut(); });
+  $(".airmap", stage).addEventListener("scroll", () => { if (!pop.hidden) shut(); }, { passive: true });
+}
 /* on a phone the map is wider than the screen: start with Paro in the middle */
 $$(".airmap").forEach(m => { const p = $(".home .dot", m).getBoundingClientRect(), b = m.getBoundingClientRect(); m.scrollLeft = p.left - b.left - b.width / 2; });
 /* choosing a page section from the phone menu closes the menu */
@@ -102,9 +171,15 @@ const form = $("#enquiry");
 if (form) {
   const t = new URLSearchParams(location.search).get("tour");
   if (t && [...form.tour.options].some(o => o.value === t)) form.tour.value = t;
+  const fest = (new URLSearchParams(location.search).get("festival") || "").replace(/[^A-Za-z ]/g, "").slice(0, 60);      // from the festival calendar
+  if (fest) form.message.value = `We would like to attend: ${fest}\n`;
+  const now = new Date(); form.arrival.min = new Date(now - now.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
   const compose = () => {
-    const f = form.elements, tour = f.tour.selectedOptions[0].textContent;
-    return { subject: `Trip enquiry: ${tour}`, body: [`Name: ${`${f.first.value} ${f.last.value}`.trim()}`, `Email: ${f.email.value}`, `Tour: ${tour}`, "", f.message.value].join("\n") };
+    const f = form.elements, tour = f.tour.selectedOptions[0].dataset.en;
+    const likes = $$("input[name=likes]:checked", form).map(i => i.value).join(", ");
+    const rows = [["Name", `${f.first.value} ${f.last.value}`.trim()], ["Email", f.email.value], ["Phone or WhatsApp", f.phone.value],
+      ["Tour", tour], ["Arrival date", f.arrival.value], ["Nights", f.nights.value], ["Adults", f.adults.value], ["Children", f.children.value], ["Stay", f.stay.value], ["Interests", likes]];
+    return { subject: `Trip enquiry: ${tour}`, body: [...rows.filter(r => r[1]).map(r => r.join(": ")), "", f.message.value].join("\n") };
   };
   form.addEventListener("submit", e => {
     e.preventDefault(); const m = compose();
@@ -164,7 +239,9 @@ if (folder) {
   $(".zoom").addEventListener("click", () => {
     if (!window.HTMLDialogElement) return;      // very old Safari: the map on the page stays as it is
     const box = Object.assign(document.createElement("dialog"), { className: "mapfull" }), shut = Object.assign(document.createElement("button"), { type: "button", textContent: "Close map" });
-    box.setAttribute("aria-label", "Route map"); box.append($(".zoom svg").cloneNode(true), shut); document.body.append(box); box.showModal();
+    box.setAttribute("aria-label", "Route map"); box.append($(".zoom svg, .zoom img").cloneNode(true), shut); document.body.append(box); box.showModal();
+    /* the sharper picture is only fetched for the full view, and replaces the small one once it has arrived */
+    const im = $("image, img", box), big = im.dataset.large; if (big) { const p = new Image(); p.onload = () => im.setAttribute(im.localName === "img" ? "src" : "href", big); p.src = big; }
     box.addEventListener("click", e => { if (e.target === box || e.target === shut) box.close(); }); box.addEventListener("close", () => { box.remove(); $(".zoom").focus(); });
   });
 }

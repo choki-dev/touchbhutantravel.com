@@ -14,7 +14,7 @@ PLACES = {
 # names moved on single maps, where the usual side is crowded
 _haa = {"Paro":"t"}
 SIDES = {"nub-tshonapata-trek":{"Haa":"t","Paro":"t","Tshonapata":"t"},"bhutan-freedom-cycling":{"Paro":"r"},"hidden-bike-trails-of-the-himalayas":_haa,"motorcycle-grand-tour":{**_haa,"Trongsa":"b"},"dagala-thousand-lakes-trek":{"Thimphu":"l"},
- "great-bhutan-bicycle-journey":{**_haa,"Thimphu":"b","Punakha":"t","Sengor":"","Ura":"","Phobjikha":"b","Wamrong":"r","Trongsa":"t","Bumthang":"b"},"trans-bhutan-trail":{**_haa,"Thimphu":"b","Sengor":"","Bumthang":"tl"},
+ "great-bhutan-bicycle-journey":{**_haa,"Thimphu":"b","Punakha":"t","Sengor":"","Ura":"","Phobjikha":"b","Wamrong":"r","Trongsa":"br","Bumthang":"tl"},"trans-bhutan-trail":{**_haa,"Thimphu":"b","Sengor":"","Bumthang":"tl"},
  "snow-leopard-trek":{"Punakha":"r"},"wanderlust-bhutan":{"Punakha":"r","Trongsa":"b"},"fly-fishing-tour":{"Trongsa":"t"},"bird-watching-tour":{"Trongsa":"bl"},"snowman-trek":{"Bumthang":"r"}}
 # bends in the roads, not shown as stops
 BENDS = {"chuzom":(89.55,27.32),"chukha":(89.55,27.10),"gedu":(89.50,26.93),"haachu":(89.42,27.27),"dochula":(89.75,27.49),"wangdue":(89.90,27.49),"nobding":(90.10,27.51),"pelela":(90.21,27.53),"yutongla":(90.62,27.52),"dodena":(89.64,27.60)}
@@ -26,22 +26,22 @@ ROUTE = {
  "6-day-happiness-tour":"Phuentsholing | Thimphu Thimphu Punakha Paro Paro Phuentsholing",
  "7-day-cultural-tour":"Paro | Thimphu Thimphu Punakha Paro Paro Paro Paro",
  "9-day-cultural-tour":"Paro | Thimphu Thimphu Punakha Punakha Phobjikha>Bumthang Tang>Bumthang Punakha Paro Paro",
- "10-day-cultural-tour":"Paro | Thimphu Thimphu Punakha Punakha Phobjikha>Bumthang Tang>Bumthang Punakha Paro Paro Paro",
- "13-day-cultural-tour":"Paro | Thimphu Thimphu Thimphu Punakha Punakha Phobjikha Bumthang Tang>Bumthang Paro Paro Paro Paro Paro",
- "druk-path-trek":"Paro | Paro Paro ~Jela_Dzong ~Jangchulakha ~Jimilang_Tsho ~Simkota_Lake ~Phajoding>~Thimphu Thimphu Punakha Paro Paro",
+ "10-day-cultural-tour":"Paro | Thimphu Thimphu Punakha Punakha Phobjikha Bumthang Tang>Bumthang Paro Paro Paro",
+ "13-day-cultural-tour":"Paro | Thimphu Thimphu Thimphu Punakha Punakha Phobjikha Bumthang Tang>Bumthang Paro Haa Paro Paro Paro",
+ "druk-path-trek":"Paro | Paro Paro ~Jangchulakha ~Jimilang_Tsho ~Simkota_Lake ~Phajoding>~Thimphu Thimphu Punakha Paro Paro",
  "dagala-thousand-lakes-trek":"Paro | Paro Paro Genekha>~Gur ~Labatama Labatama ~Panka ~Chamgang>Thimphu Thimphu Punakha Paro Paro",
  "nub-tshonapata-trek":"Paro | Paro Paro Paro Haa>~Womji ~Tshonapata Tshonapata ~Tsojo ~Haa>Paro Thimphu Punakha Paro Paro",
  "jomolhari-trek":"Paro | "+_jomo+"~Shodu ~Barshong>~dodena>Thimphu Thimphu Punakha Punakha Paro Paro",
  "snow-leopard-trek":"Paro | "+_jomo+_laya+"~Gasa>Punakha Paro Paro",
- "snowman-trek":"Paro | "+_jomo+_laya+"~Rodophu ~Narithang ~Tarina ~Woche ~Lhedi ~Thanza Thanza ~Tshorim ~Geshe_Woma ~Warathang ~Dur_Tshachu ~Tshochenchen ~Dur Bumthang Phobjikha Punakha Paro Paro",
+ "snowman-trek":"Paro | Paro Paro Paro Shana>~Thangthangka ~Jangothang Jangothang ~Lingshi "+_laya+"Laya ~Rodophu ~Narithang ~Tarina ~Woche ~Lhedi ~Thanza Thanza ~Tshorim ~Geshe_Woma ~Warathang ~Dur_Tshachu ~Tshochenchen ~Dur Bumthang Phobjikha Punakha Paro Paro",
  "trans-bhutan-trail":"Paro | Paro ~Haa Haa ~Ngopa ~Damchenang ~Tsalunang ~Thimphu ~Hongtsho ~Thinleygang ~Punakha ~Lingmukha ~Samtengang ~Razawo ~Longtey ~Chendebji ~Trongsa>~Kewathang ~Geytsa ~Bumthang Bumthang ~Phomdrong ~Ura ~Gayzamchu ~Sengor ~Latongla ~Lingmithang ~Mongar ~Korila ~Sherizampa ~Drametse ~Gongthung ~Trashigang *Paro Paro Paro",
- "short-hikes-in-bhutan":"Paro | Paro Paro Thimphu Thimphu Thimphu Punakha Phobjikha Paro Paro Paro Paro Paro",
+ "short-hikes-in-bhutan":"Paro | Paro Thimphu Thimphu Punakha Punakha Phobjikha Paro Haa Haa Haa Paro Paro Paro Paro",
  "wanderlust-bhutan":"Paro | Paro Paro Paro Paro Paro Shana>~Thangthangka ~Jangothang Jangothang ~Lingshi "+_laya+"Laya ~Gasa Punakha Punakha Punakha Phobjikha Phobjikha Trongsa Bumthang Tang>Bumthang Ura>Bumthang Thimphu Thimphu Thimphu Paro Paro",
  "bhutan-freedom-cycling":"Paro | Paro Paro Shana>Paro Haa Thimphu Punakha Phobjikha Phobjikha Trongsa Bumthang Paro Paro",
  "hidden-bike-trails-of-the-himalayas":"Paro | Paro Paro Haa Paro>Thimphu Thimphu Punakha Punakha Phobjikha Trongsa Bumthang Bumthang Paro Paro",
  "great-bhutan-bicycle-journey":"Paro | Paro Paro Paro Haa Thimphu Punakha Punakha Phobjikha Trongsa Bumthang Tang Ura Sengor Mongar Mongar Trashigang Trashigang Wamrong Samdrup_Jongkhar Samdrup_Jongkhar",
  "hidden-trails-of-himalayas":"Paro | Thimphu Thimphu Punakha Punakha Phobjikha Trongsa Bumthang Bumthang Paro Paro Paro Paro",
- "motorcycle-grand-tour":"Paro | Thimphu Phobjikha Trongsa>Bumthang Tang>Ura>Bumthang Trongsa Zhemgang>Gelephu Tsirang>Punakha Paro Haa>Paro Paro Paro",
+ "motorcycle-grand-tour":"Paro | Thimphu Phobjikha Trongsa>Bumthang Tang>Ura>Trongsa Panbang Panbang Gelephu Tsirang>Punakha Haa Paro Paro Paro",
  "bird-watching-tour":"Paro | Thimphu Thimphu Thimphu Punakha Punakha Phobjikha Trongsa Tingtibi Tingtibi Bumthang Bumthang Paro Paro Paro",
  "fly-fishing-tour":"Paro | Paro Paro Paro Thimphu Punakha Panbang Panbang Trongsa Phobjikha Paro Paro",
 }
